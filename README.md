@@ -6,60 +6,53 @@ Alongside the institutional website, this project integrates an interactive **Gr
 
 ---
 
-## Application & Section Flow Diagram
-
-### 1. Multi-Page Navigation & Routing Flow
+## Overall Website Architecture Flowchart
 
 ```mermaid
 flowchart TD
-    Root["App Layout (PageLoader + Navbar + AnnouncementBar + SearchModal)"] --> Home["/ Home Page"]
-    Root --> About["/about About IIMT"]
-    Root --> Vision["/vision-mission Vision and Mission"]
-    Root --> Academics["/academics Academic Programmes"]
-    Academics --> ProgramDetail["/academics/:slug Individual Course Details"]
-    Root --> Admissions["/admissions Admissions 2026-27"]
-    Root --> Placement["/placement SD and P Placement Cell"]
-    Root --> CampusLife["/campus-life Campus Life and Facilities"]
-    Root --> Achievements["/achievements Achievements, MoUs and Awards"]
-    Root --> Notices["/notices Notices and Announcements"]
-    Root --> Faculty["/faculty Faculty and Departments"]
-    Root --> Contact["/contact Contact Us"]
-    Root --> SimPage["/project-simulation Group Project Simulation"]
-    Root --> Footer["Global Footer (Regulatory Links, Committees, Helplines)"]
-```
+    Root["IIMT Bhubaneswar Website"] --> Global["Global Layout"]
+    Root --> Home["Home Page Sections"]
+    Root --> Pages["Dedicated Institutional Pages"]
+    Root --> Sim["Group Project Simulation"]
 
-### 2. Home Page Section-by-Section Flow
+    Global --> Ticker["Announcement Ticker (AICTE, BPUT, Admissions, Helplines)"]
+    Global --> Nav["Responsive Navbar and Apply CTA"]
+    Global --> Search["Global Search Modal (Courses, Notices, Faculty)"]
+    Global --> Footer["Institutional Footer (Address, Policies, Statutory Committees)"]
 
-```mermaid
-flowchart TD
-    S0["01. Page Loader (Initial Logo Reveal)"] --> S1["02. Announcement Bar (Scrolling Official Notices Ticker)"]
-    S1 --> S2["03. Navigation Bar and Search Modal (Dropdowns, Apply CTA, Global Search)"]
-    S2 --> S3["04. Hero Section (Editorial Typography + 4-Plate Campus Switcher)"]
-    S3 --> S4["05. Institutional Introduction (Est. 2007 Heritage, Kaizen, Verified Counters)"]
-    S4 --> S5["06. Academic Programmes Slider (9 B.Tech, M.Tech, MBA, MCA Courses)"]
-    S5 --> S6["07. Why Choose IIMT? (6 Core Institutional Pillars)"]
-    S6 --> S7["08. Placement and Career Development (SD and P Cell, Recruiters, Internships)"]
-    S7 --> S8["09. Campus Life Gallery (Filterable Photo Grid + Lightbox)"]
-    S8 --> S9["10. Achievements and Affiliations (UNESCO UniTwin, AIMS, ISTD, NHRD, IIC, BPGVS)"]
-    S9 --> S10["11. IIMT Lecture Notes (Management and Engineering Book Showcase)"]
-    S10 --> S11["12. Academic Leadership Voices (Chairman, Director, Principal)"]
-    S11 --> S12["13. Virtual Campus Tour (Embedded Campus Video Archive)"]
-    S12 --> S13["14. News and Announcements (Official Circulars and Approvals)"]
-    S13 --> S14["15. Group Project Simulation (Student / Faculty / Admin Dashboards + Notice Board)"]
-    S14 --> S15["16. Newsletter Subscription (Validated Form + Brochure Link)"]
-    S15 --> S16["17. Institutional Footer (Address, Helplines, Policies, Statutory Committees)"]
-```
+    Home --> H1["Hero Section (Editorial Headline + 4-Plate Campus Switcher)"]
+    Home --> H2["Institutional Intro (Est. 2007, Kaizen, Verified Counters)"]
+    Home --> H3["Academic Programmes Slider (9 Courses via Swiper.js)"]
+    Home --> H4["Why Choose IIMT (6 Core Pillars)"]
+    Home --> H5["SD and P Placement Cell (Recruiters and Internship Partners)"]
+    Home --> H6["Campus Life Gallery (Filterable Photos and Lightbox)"]
+    Home --> H7["Affiliations and Certificates (UNESCO UniTwin, AIMS, ISTD, NHRD, IIC, BPGVS)"]
+    Home --> H8["IIMT Lecture Notes (Management and Engineering Books)"]
+    Home --> H9["Academic Leadership Voices (Chairman, Director, Principal)"]
+    Home --> H10["Virtual Campus Tour (YouTube and Facebook Media)"]
+    Home --> H11["News and Announcements (Official Circular Cards)"]
+    Home --> H12["Embedded Project Simulation Preview"]
+    Home --> H13["Newsletter Subscription (Validated Form)"]
 
-### 3. Group Project Simulation Flow
+    Pages --> P1["/about (Heritage, Leadership, Disclosures)"]
+    Pages --> P2["/vision-mission (Vision, Mission, Ethos)"]
+    Pages --> P3["/academics (Filterable Programs and Centres)"]
+    P3 --> P3a["/academics/:slug (B.Tech, M.Tech, MBA, MCA Details)"]
+    Pages --> P4["/admissions (Seat Matrix, Scholarships, Fee PDF)"]
+    Pages --> P5["/placement (SD and P Cell, Recruiters, Photos)"]
+    Pages --> P6["/campus-life (Hostels, Library, Labs, Transport)"]
+    Pages --> P7["/achievements (AICTE UHV, MoUs, Endowments)"]
+    Pages --> P8["/notices (Searchable Official Circulars)"]
+    Pages --> P9["/faculty (9 Departments Directory)"]
+    Pages --> P10["/contact (Validated Inquiry Form and Helplines)"]
 
-```mermaid
-flowchart LR
-    Role["Select Prototype Role"] --> Student["Student Dashboard (Notices, Events, Faculty Messages, Query Form)"]
-    Role --> Faculty["Faculty Dashboard (Dept. Circulars, Student Query Queue, Post Notice)"]
-    Role --> Admin["Administrator Dashboard (Dept. Metrics, Broadcast Health, Notice Publisher)"]
-    Student --> Board["Digital Notice Board (Category Filters: Academic, Exams, Events, Placement, Admin)"]
-    Faculty --> Board
-    Admin --> Board
+    Sim --> SimModules["9 Core System Modules"]
+    Sim --> SimRoles["Role-Based Interactive Dashboard"]
+    Sim --> SimBoard["Digital Notice Board (Category Filters)"]
+
+    SimRoles --> R1["Student Dashboard (Notices, Events, Messages, Query Form)"]
+    SimRoles --> R2["Faculty Dashboard (Dept. Updates, Query Queue, Post Notice)"]
+    SimRoles --> R3["Administrator Dashboard (Dept. Overview, Notice Publisher)"]
 ```
 
 ---
