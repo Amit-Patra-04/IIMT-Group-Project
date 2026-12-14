@@ -40,7 +40,7 @@ export default function Academics() {
                   key={cat}
                   type="button"
                   onClick={() => setCategory(cat)}
-                  className={`px-4 py-2 text-xs font-semibold uppercase tracking-[0.15em] border transition-colors ${
+                  className={`px-4 py-2 text-xs sm:text-sm font-semibold uppercase tracking-[0.12em] border transition-colors ${
                     category === cat
                       ? 'bg-[#101D35] text-white border-[#101D35]'
                       : 'bg-white text-[#252A32] border-[#101D35]/15 hover:border-[#183D66]'
@@ -59,7 +59,7 @@ export default function Academics() {
                 onChange={(e) => setQuery(e.target.value)}
                 placeholder="Filter programmes or departments..."
                 aria-label="Filter academic programmes"
-                className="w-full bg-white border border-[#101D35]/15 pl-10 pr-4 py-2.5 text-sm text-[#101D35] focus:outline-none focus:border-[#183D66]"
+                className="w-full bg-white border border-[#101D35]/15 pl-10 pr-4 py-2.5 text-sm sm:text-base text-[#101D35] focus:outline-none focus:border-[#183D66]"
               />
             </div>
           </div>
@@ -79,7 +79,7 @@ export default function Academics() {
                   setCategory('All');
                   setQuery('');
                 }}
-                className="mt-4 px-5 py-2.5 bg-[#101D35] text-white text-xs uppercase tracking-widest font-semibold"
+                className="mt-4 px-5 py-2.5 bg-[#101D35] text-white text-xs sm:text-sm uppercase tracking-widest font-semibold"
               >
                 Reset Filters
               </button>
@@ -104,18 +104,18 @@ export default function Academics() {
                 className="bg-[#F7F6F2] border border-[#101D35]/10 p-6 flex flex-col justify-between"
               >
                 <div>
-                  <h3 className="font-serif text-lg text-[#101D35] leading-snug">{centre.name}</h3>
-                  <p className="text-sm text-[#555E6B] mt-2.5 leading-relaxed">{centre.focus}</p>
+                  <h3 className="font-serif text-xl text-[#101D35] leading-snug">{centre.name}</h3>
+                  <p className="text-sm sm:text-[15px] text-[#555E6B] mt-2.5 leading-relaxed">{centre.focus}</p>
                 </div>
                 <div className="mt-5 pt-4 border-t border-[#101D35]/10">
                   <a
                     href={centre.url}
                     target="_blank"
                     rel="noreferrer"
-                    className="editorial-link text-xs font-semibold uppercase tracking-[0.14em] text-[#183D66]"
+                    className="editorial-link text-xs sm:text-sm font-semibold uppercase tracking-[0.12em] text-[#183D66]"
                   >
                     <span>Official Centre Page</span>
-                    <ArrowUpRight className="w-3.5 h-3.5" />
+                    <ArrowUpRight className="w-4 h-4" />
                   </a>
                 </div>
               </div>

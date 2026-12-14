@@ -59,11 +59,11 @@ export default function CampusLife() {
               const Icon = fac.icon;
               return (
                 <div key={fac.title} className="bg-white border border-[#101D35]/10 p-7">
-                  <div className="h-11 w-11 bg-[#101D35] text-[#C6A46A] flex items-center justify-center mb-5">
-                    <Icon className="w-5 h-5" />
+                  <div className="h-12 w-12 bg-[#101D35] text-[#C6A46A] flex items-center justify-center mb-5">
+                    <Icon className="w-6 h-6" />
                   </div>
-                  <h3 className="font-serif text-xl text-[#101D35] mb-2.5">{fac.title}</h3>
-                  <p className="text-sm text-[#555E6B] leading-relaxed">{fac.desc}</p>
+                  <h3 className="font-serif text-xl sm:text-2xl text-[#101D35] mb-2.5">{fac.title}</h3>
+                  <p className="text-sm sm:text-base text-[#555E6B] leading-relaxed">{fac.desc}</p>
                 </div>
               );
             })}

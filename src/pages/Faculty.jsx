@@ -37,15 +37,15 @@ export default function Faculty() {
       <section className="py-16 sm:py-24 bg-[#F7F6F2]">
         <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10">
           <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4 mb-10 pb-6 border-b border-[#101D35]/12">
-            <div className="flex items-center gap-3 flex-wrap">
-              <label htmlFor="dept-filter" className="text-xs font-semibold uppercase tracking-wider text-[#183D66]">
+            <div className="flex flex-col sm:flex-row sm:items-center gap-3 w-full lg:w-auto">
+              <label htmlFor="dept-filter" className="text-xs sm:text-sm font-semibold uppercase tracking-wider text-[#183D66] shrink-0">
                 Department:
               </label>
               <select
                 id="dept-filter"
                 value={selectedDept}
                 onChange={(e) => setSelectedDept(e.target.value)}
-                className="bg-white border border-[#101D35]/15 px-4 py-2.5 text-sm text-[#101D35] focus:outline-none focus:border-[#183D66]"
+                className="w-full sm:w-auto bg-white border border-[#101D35]/15 px-4 py-2.5 text-sm sm:text-base text-[#101D35] focus:outline-none focus:border-[#183D66]"
               >
                 {deptNames.map((name) => (
                   <option key={name} value={name}>
@@ -63,7 +63,7 @@ export default function Faculty() {
                 onChange={(e) => setQuery(e.target.value)}
                 placeholder="Search faculty name or role..."
                 aria-label="Search faculty directory"
-                className="w-full bg-white border border-[#101D35]/15 pl-10 pr-4 py-2.5 text-sm text-[#101D35] focus:outline-none focus:border-[#183D66]"
+                className="w-full bg-white border border-[#101D35]/15 pl-10 pr-4 py-2.5 text-sm sm:text-base text-[#101D35] focus:outline-none focus:border-[#183D66]"
               />
             </div>
           </div>
@@ -73,21 +73,21 @@ export default function Faculty() {
               <div key={dept.department} className="bg-white border border-[#101D35]/10 p-6 sm:p-8">
                 <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-5 mb-6 border-b border-[#101D35]/10">
                   <div>
-                    <h2 className="font-serif text-2xl text-[#101D35]">{dept.department}</h2>
-                    <p className="text-xs text-[#183D66] font-semibold mt-1">
+                    <h2 className="font-serif text-2xl sm:text-3xl text-[#101D35]">{dept.department}</h2>
+                    <p className="text-sm text-[#183D66] font-semibold mt-1">
                       Head of Department: {dept.hod}
                     </p>
                   </div>
-                  <span className="text-xs text-[#555E6B] bg-[#F7F6F2] px-3 py-1 border border-[#101D35]/10 self-start">
+                  <span className="text-xs sm:text-sm text-[#555E6B] bg-[#F7F6F2] px-3 py-1 border border-[#101D35]/10 self-start">
                     {dept.members.length} Faculty Listed
                   </span>
                 </div>
 
-                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
                   {dept.members.map((m) => (
                     <div
                       key={m.name}
-                      className="bg-[#F7F6F2] border border-[#101D35]/10 p-4 flex items-center gap-4"
+                      className="bg-[#F7F6F2] border border-[#101D35]/10 p-4 sm:p-5 flex items-center gap-4"
                     >
                       {m.image ? (
                         <img
@@ -102,10 +102,10 @@ export default function Faculty() {
                         </div>
                       )}
                       <div>
-                        <h3 className="font-serif text-base text-[#101D35] font-medium">
+                        <h3 className="font-serif text-lg text-[#101D35] font-medium">
                           {m.name}
                         </h3>
-                        <p className="text-xs text-[#555E6B] mt-0.5 leading-snug">
+                        <p className="text-xs sm:text-sm text-[#555E6B] mt-0.5 leading-snug">
                           {m.designation}
                         </p>
                       </div>
@@ -117,7 +117,7 @@ export default function Faculty() {
           </div>
 
           <div className="mt-10 bg-white border border-[#101D35]/10 p-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
-            <p className="text-xs text-[#555E6B]">
+            <p className="text-sm text-[#555E6B]">
               For full BPUT registration IDs, Visiting Professors, and Global Academic Mentors,
               visit the official faculty &amp; mentor directory on iimt.ac.in.
             </p>
@@ -126,28 +126,28 @@ export default function Faculty() {
                 href="https://www.iimt.ac.in/faculty.php"
                 target="_blank"
                 rel="noreferrer"
-                className="editorial-link text-xs font-semibold uppercase tracking-[0.14em] text-[#183D66]"
+                className="editorial-link text-xs sm:text-sm font-semibold uppercase tracking-[0.12em] text-[#183D66]"
               >
                 <span>Core Faculty</span>
-                <ArrowUpRight className="w-3.5 h-3.5" />
+                <ArrowUpRight className="w-4 h-4" />
               </a>
               <a
                 href="https://www.iimt.ac.in/vfaculty.php"
                 target="_blank"
                 rel="noreferrer"
-                className="editorial-link text-xs font-semibold uppercase tracking-[0.14em] text-[#183D66]"
+                className="editorial-link text-xs sm:text-sm font-semibold uppercase tracking-[0.12em] text-[#183D66]"
               >
                 <span>Visiting Faculty</span>
-                <ArrowUpRight className="w-3.5 h-3.5" />
+                <ArrowUpRight className="w-4 h-4" />
               </a>
               <a
                 href="https://www.iimt.ac.in/mentors-list.php"
                 target="_blank"
                 rel="noreferrer"
-                className="editorial-link text-xs font-semibold uppercase tracking-[0.14em] text-[#183D66]"
+                className="editorial-link text-xs sm:text-sm font-semibold uppercase tracking-[0.12em] text-[#183D66]"
               >
                 <span>Global Mentors</span>
-                <ArrowUpRight className="w-3.5 h-3.5" />
+                <ArrowUpRight className="w-4 h-4" />
               </a>
             </div>
           </div>

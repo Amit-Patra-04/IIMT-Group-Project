@@ -20,7 +20,7 @@ export default function VisionMission() {
             <div className="h-12 w-12 bg-[#183D66] flex items-center justify-center text-[#C6A46A] mb-6">
               <Compass className="w-6 h-6" />
             </div>
-            <p className="text-[11px] uppercase tracking-[0.22em] text-[#C6A46A] font-semibold mb-3">
+            <p className="text-xs sm:text-[13px] uppercase tracking-[0.2em] text-[#C6A46A] font-semibold mb-3">
               Our Vision
             </p>
             <h2 className="font-serif text-2xl sm:text-3xl leading-snug text-white">
@@ -32,7 +32,7 @@ export default function VisionMission() {
             <div className="h-12 w-12 bg-[#F7F6F2] flex items-center justify-center text-[#183D66] mb-6">
               <Target className="w-6 h-6" />
             </div>
-            <p className="text-[11px] uppercase tracking-[0.22em] text-[#183D66] font-semibold mb-3">
+            <p className="text-xs sm:text-[13px] uppercase tracking-[0.2em] text-[#183D66] font-semibold mb-3">
               Our Mission
             </p>
             <h2 className="font-serif text-2xl sm:text-3xl leading-snug text-[#101D35]">
@@ -67,8 +67,8 @@ export default function VisionMission() {
             ].map((item, idx) => (
               <div key={item.title} className="bg-[#F7F6F2] border border-[#101D35]/10 p-7">
                 <span className="font-serif text-2xl text-[#C6A46A]">0{idx + 1}</span>
-                <h3 className="font-serif text-xl text-[#101D35] mt-3 mb-3">{item.title}</h3>
-                <p className="text-sm text-[#555E6B] leading-relaxed">{item.text}</p>
+                <h3 className="font-serif text-xl sm:text-2xl text-[#101D35] mt-3 mb-3">{item.title}</h3>
+                <p className="text-sm sm:text-base text-[#555E6B] leading-relaxed">{item.text}</p>
               </div>
             ))}
           </div>
@@ -76,7 +76,7 @@ export default function VisionMission() {
           <div className="mt-10">
             <Link
               to="/academics"
-              className="inline-flex items-center gap-2 bg-[#101D35] hover:bg-[#183D66] text-white text-xs font-semibold uppercase tracking-[0.16em] px-6 py-3.5 transition-colors"
+              className="inline-flex items-center gap-2 bg-[#101D35] hover:bg-[#183D66] text-white text-xs sm:text-sm font-semibold uppercase tracking-[0.15em] px-6 py-3.5 transition-colors"
             >
               <span>Explore Academic Programmes</span>
               <ArrowRight className="w-4 h-4 text-[#C6A46A]" />

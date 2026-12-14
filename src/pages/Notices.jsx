@@ -37,7 +37,7 @@ export default function Notices() {
                   key={cat}
                   type="button"
                   onClick={() => setCategory(cat)}
-                  className={`px-3.5 py-2 text-xs font-semibold uppercase tracking-[0.12em] border transition-colors ${
+                  className={`px-3.5 py-2 text-xs sm:text-sm font-semibold uppercase tracking-[0.1em] border transition-colors ${
                     category === cat
                       ? 'bg-[#101D35] text-white border-[#101D35]'
                       : 'bg-white text-[#252A32] border-[#101D35]/15 hover:border-[#183D66]'
@@ -56,7 +56,7 @@ export default function Notices() {
                 onChange={(e) => setQuery(e.target.value)}
                 placeholder="Search notices or approvals..."
                 aria-label="Search official notices"
-                className="w-full bg-white border border-[#101D35]/15 pl-10 pr-4 py-2.5 text-sm text-[#101D35] focus:outline-none focus:border-[#183D66]"
+                className="w-full bg-white border border-[#101D35]/15 pl-10 pr-4 py-2.5 text-sm sm:text-base text-[#101D35] focus:outline-none focus:border-[#183D66]"
               />
             </div>
           </div>
@@ -76,7 +76,7 @@ export default function Notices() {
                   setCategory('All');
                   setQuery('');
                 }}
-                className="mt-4 px-5 py-2.5 bg-[#101D35] text-white text-xs uppercase tracking-widest font-semibold"
+                className="mt-4 px-5 py-2.5 bg-[#101D35] text-white text-xs sm:text-sm uppercase tracking-widest font-semibold"
               >
                 Show All Notices
               </button>

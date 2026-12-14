@@ -30,7 +30,6 @@ import ProjectSimulation from '../components/ProjectSimulation';
 import { PROGRAMS } from '../data/programs';
 import { OFFICIAL_NOTICES } from '../data/announcements';
 import {
-  INSTITUTION,
   LEADERSHIP,
   AFFILIATIONS,
   LECTURE_NOTES,
@@ -125,10 +124,10 @@ export default function Home() {
       <section
         id="institutional-intro"
         ref={introTriggerRef}
-        className="py-20 sm:py-28 bg-[#F7F6F2]"
+        className="py-16 sm:py-24 bg-[#F7F6F2]"
       >
         <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-center">
             <div className="lg:col-span-6 space-y-6">
               <SectionHeading
                 eyebrow="Institutional Heritage · Est. 2007"
@@ -136,7 +135,7 @@ export default function Home() {
                 subtitle="Interscience Institute of Management & Technology (IIMT), Bhubaneswar was established in 2007 by committed academicians to deliver comprehensive education across Management and Engineering."
               />
 
-              <p className="text-sm sm:text-base text-[#555E6B] leading-relaxed">
+              <p className="text-base sm:text-[17px] text-[#555E6B] leading-relaxed">
                 Situated on a tranquil, pollution-free 10-acre green campus at Kantabada,
                 Bhubaneswar, IIMT combines rigorous technical and business instruction with a
                 broad-based education that prepares students for lifelong leadership. Affiliated
@@ -145,7 +144,7 @@ export default function Home() {
                 &amp; Human Rights.
               </p>
 
-              <div className="grid grid-cols-3 gap-6 pt-4 border-t border-[#101D35]/12">
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-5 sm:gap-6 pt-5 border-t border-[#101D35]/12">
                 <div>
                   <p
                     ref={counterYearsRef}
@@ -153,7 +152,7 @@ export default function Home() {
                   >
                     2007
                   </p>
-                  <p className="text-xs text-[#555E6B] mt-1">Year Founded</p>
+                  <p className="text-sm text-[#555E6B] mt-1">Year Founded</p>
                 </div>
                 <div>
                   <p
@@ -162,7 +161,7 @@ export default function Home() {
                   >
                     540+
                   </p>
-                  <p className="text-xs text-[#555E6B] mt-1">Approved Annual Intake</p>
+                  <p className="text-sm text-[#555E6B] mt-1">Approved Annual Intake</p>
                 </div>
                 <div>
                   <p
@@ -171,21 +170,21 @@ export default function Home() {
                   >
                     5000+
                   </p>
-                  <p className="text-xs text-[#555E6B] mt-1">Library Volumes</p>
+                  <p className="text-sm text-[#555E6B] mt-1">Library Volumes</p>
                 </div>
               </div>
 
               <div className="pt-2 flex flex-wrap gap-6">
                 <Link
                   to="/about"
-                  className="editorial-link text-xs font-semibold uppercase tracking-[0.16em] text-[#101D35]"
+                  className="editorial-link text-xs sm:text-sm font-semibold uppercase tracking-[0.15em] text-[#101D35]"
                 >
                   <span>Read Institutional History</span>
                   <ArrowRight className="w-4 h-4 text-[#C6A46A]" />
                 </Link>
                 <Link
                   to="/vision-mission"
-                  className="editorial-link text-xs font-semibold uppercase tracking-[0.16em] text-[#183D66]"
+                  className="editorial-link text-xs sm:text-sm font-semibold uppercase tracking-[0.15em] text-[#183D66]"
                 >
                   <span>Vision &amp; Mission</span>
                   <ArrowRight className="w-4 h-4 text-[#C6A46A]" />
@@ -203,11 +202,11 @@ export default function Home() {
                     className="w-full h-full object-cover"
                   />
                 </div>
-                <div className="hidden sm:block bg-[#101D35] text-white p-6 max-w-xs -mt-16 ml-auto mr-6 relative z-10 border-l-4 border-[#C6A46A] shadow-xl">
-                  <p className="text-[10px] uppercase tracking-[0.2em] text-[#C6A46A] font-semibold">
+                <div className="hidden sm:block bg-[#101D35] text-white p-6 max-w-sm -mt-16 ml-auto mr-6 relative z-10 border-l-4 border-[#C6A46A] shadow-xl">
+                  <p className="text-xs uppercase tracking-[0.18em] text-[#C6A46A] font-semibold">
                     Kaizen Philosophy
                   </p>
-                  <p className="font-serif text-base mt-1.5 leading-snug">
+                  <p className="font-serif text-lg mt-1.5 leading-snug">
                     &ldquo;Never-ending efforts for improvement involving teachers, students, and
                     staff alike.&rdquo;
                   </p>
@@ -219,7 +218,7 @@ export default function Home() {
       </section>
 
       {/* 5: Academic Programs (Swiper Interactive Slider) */}
-      <section className="py-20 sm:py-28 bg-white border-y border-[#101D35]/10">
+      <section className="py-16 sm:py-24 bg-white border-y border-[#101D35]/10">
         <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
             <SectionHeading
@@ -229,7 +228,7 @@ export default function Home() {
             />
             <Link
               to="/academics"
-              className="shrink-0 inline-flex items-center gap-2 bg-[#101D35] hover:bg-[#183D66] text-white text-xs font-semibold uppercase tracking-[0.16em] px-6 py-3.5 transition-colors"
+              className="shrink-0 inline-flex items-center gap-2 bg-[#101D35] hover:bg-[#183D66] text-white text-xs sm:text-sm font-semibold uppercase tracking-[0.14em] px-6 py-3.5 transition-colors self-start md:self-auto"
             >
               <span>View All 9 Programmes</span>
               <ArrowRight className="w-4 h-4 text-[#C6A46A]" />
@@ -259,7 +258,7 @@ export default function Home() {
       </section>
 
       {/* 6: Why Choose IIMT? */}
-      <section className="py-20 sm:py-28 bg-[#101D35] text-white">
+      <section className="py-16 sm:py-24 bg-[#101D35] text-white">
         <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10">
           <SectionHeading
             dark
@@ -270,7 +269,7 @@ export default function Home() {
 
           <div
             ref={whyGridRef}
-            className="mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"
+            className="mt-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"
           >
             {WHY_CHOOSE.map((item, idx) => {
               const Icon = item.icon;
@@ -280,13 +279,13 @@ export default function Home() {
                   className="why-card bg-white/5 border border-white/10 p-7 hover:border-[#C6A46A]/60 transition-colors"
                 >
                   <div className="flex items-center justify-between mb-5">
-                    <div className="h-11 w-11 bg-[#183D66] flex items-center justify-center text-[#C6A46A]">
-                      <Icon className="w-5 h-5" />
+                    <div className="h-12 w-12 bg-[#183D66] flex items-center justify-center text-[#C6A46A]">
+                      <Icon className="w-6 h-6" />
                     </div>
-                    <span className="font-serif text-lg text-white/30">0{idx + 1}</span>
+                    <span className="font-serif text-xl text-white/35">0{idx + 1}</span>
                   </div>
-                  <h3 className="font-serif text-xl text-white mb-2.5">{item.title}</h3>
-                  <p className="text-sm text-white/75 leading-relaxed">{item.desc}</p>
+                  <h3 className="font-serif text-xl sm:text-2xl text-white mb-3">{item.title}</h3>
+                  <p className="text-sm sm:text-base text-white/80 leading-relaxed">{item.desc}</p>
                 </div>
               );
             })}
@@ -295,9 +294,9 @@ export default function Home() {
       </section>
 
       {/* 7: Placement & Career Development (SD&P Cell) */}
-      <section className="py-20 sm:py-28 bg-[#F7F6F2]">
+      <section className="py-16 sm:py-24 bg-[#F7F6F2]">
         <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
             <div className="lg:col-span-6 space-y-6">
               <SectionHeading
                 eyebrow="Self Development & Placement (SD&P) Cell"
@@ -305,7 +304,7 @@ export default function Home() {
                 subtitle="True education extends beyond earning a degree—cultivating communication clarity, technical competence, aptitude, and professional ethics."
               />
 
-              <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm text-[#252A32]">
+              <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3.5 text-sm sm:text-[15px] text-[#252A32]">
                 {[
                   'Career Development & Employability Training',
                   'Aptitude, Reasoning & Soft Skills',
@@ -325,14 +324,14 @@ export default function Home() {
                 <img
                   src="/images/leadership/smita.jpg"
                   alt="Ms. Smita Ray"
-                  className="h-16 w-16 object-cover border border-[#101D35]/10 shrink-0"
+                  className="h-16 w-16 sm:h-20 sm:w-20 object-cover border border-[#101D35]/10 shrink-0"
                 />
                 <div>
-                  <p className="text-[10px] uppercase tracking-[0.18em] text-[#C6A46A] font-semibold">
+                  <p className="text-xs uppercase tracking-[0.16em] text-[#C6A46A] font-semibold">
                     Professor-In-Charge (Training &amp; Placement)
                   </p>
-                  <p className="font-serif text-lg text-[#101D35]">Ms. Smita Ray</p>
-                  <p className="text-xs text-[#555E6B]">
+                  <p className="font-serif text-lg sm:text-xl text-[#101D35]">Ms. Smita Ray</p>
+                  <p className="text-xs sm:text-sm text-[#555E6B]">
                     Assistant Professor &amp; Head – Training &amp; Placement · MBA (HR)
                   </p>
                 </div>
@@ -340,7 +339,7 @@ export default function Home() {
 
               <Link
                 to="/placement"
-                className="inline-flex items-center gap-2 bg-[#101D35] hover:bg-[#183D66] text-white text-xs font-semibold uppercase tracking-[0.16em] px-6 py-3.5 transition-colors"
+                className="inline-flex items-center gap-2 bg-[#101D35] hover:bg-[#183D66] text-white text-xs sm:text-sm font-semibold uppercase tracking-[0.14em] px-6 py-3.5 transition-colors"
               >
                 <span>Explore SD&amp;P Cell &amp; Recruiters</span>
                 <ArrowRight className="w-4 h-4 text-[#C6A46A]" />
@@ -348,7 +347,7 @@ export default function Home() {
             </div>
 
             <div className="lg:col-span-6 space-y-6">
-              <div className="grid grid-cols-2 gap-4">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div className="aspect-[16/10] overflow-hidden bg-[#101D35]">
                   <img
                     src="/images/placement/placement.jpg"
@@ -367,11 +366,11 @@ export default function Home() {
                 </div>
               </div>
 
-              <div className="bg-white border border-[#101D35]/10 p-6">
-                <p className="text-[11px] uppercase tracking-[0.18em] text-[#183D66] font-semibold mb-4">
+              <div className="bg-white border border-[#101D35]/10 p-5 sm:p-6">
+                <p className="text-xs uppercase tracking-[0.16em] text-[#183D66] font-semibold mb-4">
                   Verified Corporate Recruiters &amp; Internship Partners
                 </p>
-                <div className="grid grid-cols-3 sm:grid-cols-5 gap-3 items-center">
+                <div className="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-5 gap-3 items-center">
                   {RECRUITERS.slice(0, 10).map((r) => (
                     <div
                       key={r.name}
@@ -387,14 +386,14 @@ export default function Home() {
                     </div>
                   ))}
                 </div>
-                <div className="mt-4 pt-4 border-t border-[#101D35]/10 flex flex-wrap gap-3 items-center">
-                  <span className="text-[11px] text-[#555E6B] font-medium">
+                <div className="mt-4 pt-4 border-t border-[#101D35]/10 flex flex-wrap gap-2.5 items-center">
+                  <span className="text-xs sm:text-sm text-[#555E6B] font-medium">
                     Internship Partners:
                   </span>
                   {INTERNSHIP_PARTNERS.slice(0, 5).map((p) => (
                     <span
                       key={p.name}
-                      className="text-xs px-2.5 py-1 bg-[#F7F6F2] text-[#101D35] border border-[#101D35]/10"
+                      className="text-xs sm:text-sm px-2.5 py-1 bg-[#F7F6F2] text-[#101D35] border border-[#101D35]/10"
                     >
                       {p.name}
                     </span>
@@ -407,7 +406,7 @@ export default function Home() {
       </section>
 
       {/* 8: Campus Life Gallery */}
-      <section className="py-20 sm:py-28 bg-white border-t border-[#101D35]/10">
+      <section className="py-16 sm:py-24 bg-white border-t border-[#101D35]/10">
         <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
             <SectionHeading
@@ -417,7 +416,7 @@ export default function Home() {
             />
             <Link
               to="/campus-life"
-              className="editorial-link text-xs font-semibold uppercase tracking-[0.16em] text-[#183D66] shrink-0"
+              className="editorial-link text-xs sm:text-sm font-semibold uppercase tracking-[0.15em] text-[#183D66] shrink-0"
             >
               <span>Explore Campus Life</span>
               <ArrowRight className="w-4 h-4 text-[#C6A46A]" />
@@ -429,7 +428,7 @@ export default function Home() {
       </section>
 
       {/* 9: Institutional Achievements & Affiliations */}
-      <section className="py-20 sm:py-28 bg-[#F7F6F2] border-t border-[#101D35]/10">
+      <section className="py-16 sm:py-24 bg-[#F7F6F2] border-t border-[#101D35]/10">
         <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
             <SectionHeading
@@ -439,7 +438,7 @@ export default function Home() {
             />
             <Link
               to="/achievements"
-              className="editorial-link text-xs font-semibold uppercase tracking-[0.16em] text-[#183D66] shrink-0"
+              className="editorial-link text-xs sm:text-sm font-semibold uppercase tracking-[0.15em] text-[#183D66] shrink-0"
             >
               <span>All Achievements &amp; MoUs</span>
               <ArrowRight className="w-4 h-4 text-[#C6A46A]" />
@@ -463,26 +462,26 @@ export default function Home() {
                       />
                     </div>
                     <div>
-                      <p className="text-[10px] uppercase tracking-[0.18em] text-[#C6A46A] font-semibold">
+                      <p className="text-xs uppercase tracking-[0.16em] text-[#C6A46A] font-semibold">
                         {aff.short}
                       </p>
-                      <h3 className="font-serif text-lg text-[#101D35] leading-snug">
+                      <h3 className="font-serif text-lg sm:text-xl text-[#101D35] leading-snug">
                         {aff.title}
                       </h3>
                     </div>
                   </div>
-                  <p className="text-xs font-semibold text-[#183D66] mb-2">{aff.membership}</p>
-                  <p className="text-sm text-[#555E6B] leading-relaxed">{aff.description}</p>
+                  <p className="text-xs sm:text-sm font-semibold text-[#183D66] mb-2">{aff.membership}</p>
+                  <p className="text-sm sm:text-[15px] text-[#555E6B] leading-relaxed">{aff.description}</p>
                 </div>
 
                 <div className="mt-5 pt-4 border-t border-[#101D35]/10">
                   <button
                     type="button"
                     onClick={() => setSelectedCert(aff)}
-                    className="editorial-link text-xs font-semibold uppercase tracking-[0.14em] text-[#101D35]"
+                    className="editorial-link text-xs sm:text-sm font-semibold uppercase tracking-[0.12em] text-[#101D35]"
                   >
                     <span>Inspect Recognition / Certificate</span>
-                    <ArrowRight className="w-3.5 h-3.5 text-[#C6A46A]" />
+                    <ArrowRight className="w-4 h-4 text-[#C6A46A]" />
                   </button>
                 </div>
               </div>
@@ -492,7 +491,7 @@ export default function Home() {
       </section>
 
       {/* 10: IIMT Lecture Notes Editorial Book Showcase */}
-      <section id="lecture-notes" className="py-20 sm:py-28 bg-[#183D66] text-white">
+      <section id="lecture-notes" className="py-16 sm:py-24 bg-[#183D66] text-white">
         <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10">
           <SectionHeading
             dark
@@ -516,11 +515,11 @@ export default function Home() {
                       className="w-full h-full object-cover"
                     />
                   </div>
-                  <span className="inline-block text-[10px] uppercase tracking-[0.18em] text-[#C6A46A] font-semibold">
+                  <span className="inline-block text-xs uppercase tracking-[0.16em] text-[#C6A46A] font-semibold">
                     {book.year} · {book.series}
                   </span>
-                  <h3 className="font-serif text-xl text-white mt-1.5">{book.title}</h3>
-                  <p className="text-xs text-white/75 mt-2 leading-relaxed">{book.description}</p>
+                  <h3 className="font-serif text-xl text-white mt-2">{book.title}</h3>
+                  <p className="text-sm text-white/80 mt-2 leading-relaxed">{book.description}</p>
                 </div>
 
                 <div className="mt-5 pt-4 border-t border-white/10 flex flex-wrap gap-3">
@@ -530,11 +529,11 @@ export default function Home() {
                       href={lnk.url}
                       target="_blank"
                       rel="noreferrer"
-                      className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-[0.14em] text-[#C6A46A] hover:text-white transition-colors"
+                      className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold uppercase tracking-[0.12em] text-[#C6A46A] hover:text-white transition-colors"
                     >
-                      <BookOpen className="w-3.5 h-3.5" />
+                      <BookOpen className="w-4 h-4" />
                       <span>{lnk.label}</span>
-                      <ArrowUpRight className="w-3 h-3" />
+                      <ArrowUpRight className="w-3.5 h-3.5" />
                     </a>
                   ))}
                 </div>
@@ -544,8 +543,8 @@ export default function Home() {
         </div>
       </section>
 
-      {/* 11: Verified Academic Leadership Voices (no fabricated student quotes) */}
-      <section className="py-20 sm:py-28 bg-white">
+      {/* 11: Verified Academic Leadership Voices */}
+      <section className="py-16 sm:py-24 bg-white">
         <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10">
           <SectionHeading
             eyebrow="Academic Leadership"
@@ -553,13 +552,13 @@ export default function Home() {
             subtitle="Verified perspectives from IIMT’s Chairman, Director, and Principal guiding our academic culture and student mentorship."
           />
 
-          <div className="mt-12 grid grid-cols-1 lg:grid-cols-3 gap-6">
+          <div className="mt-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {LEADERSHIP.map((leader) => (
               <blockquote
                 key={leader.name}
                 className="bg-[#F7F6F2] border border-[#101D35]/10 p-7 flex flex-col justify-between"
               >
-                <p className="font-serif text-lg text-[#101D35] leading-relaxed italic">
+                <p className="font-serif text-lg sm:text-xl text-[#101D35] leading-relaxed italic">
                   &ldquo;{leader.excerpt}&rdquo;
                 </p>
 
@@ -568,16 +567,16 @@ export default function Home() {
                     src={leader.image}
                     alt={leader.name}
                     loading="lazy"
-                    className="h-14 w-14 object-cover border border-[#101D35]/15 shrink-0"
+                    className="h-16 w-16 object-cover border border-[#101D35]/15 shrink-0"
                   />
                   <div>
-                    <p className="text-[10px] uppercase tracking-[0.18em] text-[#C6A46A] font-semibold">
+                    <p className="text-xs uppercase tracking-[0.16em] text-[#C6A46A] font-semibold">
                       {leader.role}
                     </p>
-                    <p className="font-serif text-base text-[#101D35] font-medium">
+                    <p className="font-serif text-lg text-[#101D35] font-medium">
                       {leader.name}
                     </p>
-                    <p className="text-[11px] text-[#555E6B] line-clamp-2">{leader.credentials}</p>
+                    <p className="text-xs sm:text-sm text-[#555E6B] line-clamp-2">{leader.credentials}</p>
                   </div>
                 </footer>
               </blockquote>
@@ -587,7 +586,7 @@ export default function Home() {
       </section>
 
       {/* 12: Virtual Campus Tour */}
-      <section className="py-20 sm:py-28 bg-[#F7F6F2] border-t border-[#101D35]/10">
+      <section className="py-16 sm:py-24 bg-[#F7F6F2] border-t border-[#101D35]/10">
         <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
             <SectionHeading
@@ -599,7 +598,7 @@ export default function Home() {
               href={VIRTUAL_TOUR_MEDIA.youtubeChannel}
               target="_blank"
               rel="noreferrer"
-              className="inline-flex items-center gap-2 bg-[#101D35] hover:bg-[#183D66] text-white text-xs font-semibold uppercase tracking-[0.16em] px-5 py-3 transition-colors shrink-0"
+              className="inline-flex items-center gap-2 bg-[#101D35] hover:bg-[#183D66] text-white text-xs sm:text-sm font-semibold uppercase tracking-[0.14em] px-5 py-3.5 transition-colors shrink-0 self-start md:self-auto"
             >
               <PlayCircle className="w-4 h-4 text-[#C6A46A]" />
               <span>View All Videos on YouTube</span>
@@ -607,7 +606,7 @@ export default function Home() {
           </div>
 
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
-            <div className="bg-white border border-[#101D35]/10 p-3">
+            <div className="bg-white border border-[#101D35]/10 p-3 sm:p-4">
               <div className="aspect-video w-full bg-[#101D35]">
                 <iframe
                   src={VIRTUAL_TOUR_MEDIA.youtubeEmbed}
@@ -617,12 +616,12 @@ export default function Home() {
                   allowFullScreen
                 />
               </div>
-              <p className="px-2 pt-3 pb-1 text-xs text-[#555E6B]">
+              <p className="px-2 pt-3 pb-1 text-sm text-[#555E6B]">
                 Official IIMT Bhubaneswar Institutional Video (YouTube)
               </p>
             </div>
 
-            <div className="bg-white border border-[#101D35]/10 p-3">
+            <div className="bg-white border border-[#101D35]/10 p-3 sm:p-4">
               <div className="aspect-video w-full bg-[#101D35] overflow-hidden">
                 <iframe
                   src={VIRTUAL_TOUR_MEDIA.facebookVideoEmbed}
@@ -632,7 +631,7 @@ export default function Home() {
                   allowFullScreen
                 />
               </div>
-              <p className="px-2 pt-3 pb-1 text-xs text-[#555E6B]">
+              <p className="px-2 pt-3 pb-1 text-sm text-[#555E6B]">
                 Campus Highlights &amp; Student Engagement (Official Facebook Video)
               </p>
             </div>
@@ -641,7 +640,7 @@ export default function Home() {
       </section>
 
       {/* 13: News & Announcements */}
-      <section className="py-20 sm:py-28 bg-white border-t border-[#101D35]/10">
+      <section className="py-16 sm:py-24 bg-white border-t border-[#101D35]/10">
         <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
             <SectionHeading
@@ -651,7 +650,7 @@ export default function Home() {
             />
             <Link
               to="/notices"
-              className="editorial-link text-xs font-semibold uppercase tracking-[0.16em] text-[#183D66] shrink-0"
+              className="editorial-link text-xs sm:text-sm font-semibold uppercase tracking-[0.15em] text-[#183D66] shrink-0"
             >
               <span>View All Notices</span>
               <ArrowRight className="w-4 h-4 text-[#C6A46A]" />
@@ -674,13 +673,13 @@ export default function Home() {
         <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
             <div className="lg:col-span-6">
-              <p className="text-[11px] uppercase tracking-[0.22em] text-[#C6A46A] font-semibold mb-2">
+              <p className="text-xs sm:text-[13px] uppercase tracking-[0.2em] text-[#C6A46A] font-semibold mb-2">
                 Stay Informed
               </p>
-              <h2 className="font-serif text-2xl sm:text-3xl text-white">
+              <h2 className="font-serif text-2xl sm:text-3xl lg:text-4xl text-white">
                 Subscribe for Institutional Bulletins &amp; Brochure Updates
               </h2>
-              <p className="text-sm text-white/75 mt-2">
+              <p className="text-sm sm:text-base text-white/80 mt-2">
                 Receive admissions notifications, IIMT Gazette highlights, and academic event
                 schedules.
               </p>
@@ -709,23 +708,23 @@ export default function Home() {
                           message: 'Please enter a valid email address.',
                         },
                       })}
-                      className="w-full bg-white text-[#101D35] pl-11 pr-4 py-3.5 text-sm focus:outline-none"
+                      className="w-full bg-white text-[#101D35] pl-11 pr-4 py-3.5 text-sm sm:text-base focus:outline-none"
                     />
                   </div>
                   {errors.email && (
-                    <p className="text-xs text-[#D9BE8C] mt-1.5">{errors.email.message}</p>
+                    <p className="text-xs sm:text-sm text-[#D9BE8C] mt-1.5">{errors.email.message}</p>
                   )}
                 </div>
                 <button
                   type="submit"
-                  className="bg-[#C6A46A] hover:bg-[#D9BE8C] text-[#101D35] font-semibold text-xs uppercase tracking-[0.18em] px-7 py-3.5 transition-colors shrink-0 self-start sm:self-auto"
+                  className="bg-[#C6A46A] hover:bg-[#D9BE8C] text-[#101D35] font-semibold text-xs sm:text-sm uppercase tracking-[0.16em] px-7 py-3.5 transition-colors shrink-0 self-start sm:self-auto"
                 >
                   Subscribe
                 </button>
               </form>
 
               {newsletterMsg && (
-                <div className="mt-3 p-3 bg-[#101D35]/70 border border-[#C6A46A]/40 text-xs text-white/90">
+                <div className="mt-3 p-3.5 bg-[#101D35]/70 border border-[#C6A46A]/40 text-xs sm:text-sm text-white/90">
                   {newsletterMsg}{' '}
                   <a
                     href="https://www.iimt.ac.in/pdf/InformationBrochure.pdf"
@@ -756,15 +755,15 @@ export default function Home() {
           >
             <div className="px-6 py-4 bg-[#101D35] text-white flex items-center justify-between">
               <div>
-                <p className="text-[10px] uppercase tracking-[0.2em] text-[#C6A46A]">
+                <p className="text-xs uppercase tracking-[0.18em] text-[#C6A46A]">
                   {selectedCert.short}
                 </p>
-                <h3 className="font-serif text-lg">{selectedCert.title}</h3>
+                <h3 className="font-serif text-xl">{selectedCert.title}</h3>
               </div>
               <button
                 type="button"
                 onClick={() => setSelectedCert(null)}
-                className="p-1 text-white/70 hover:text-white"
+                className="p-1 text-white/75 hover:text-white"
                 aria-label="Close certificate modal"
               >
                 <X className="w-5 h-5" />
@@ -776,10 +775,10 @@ export default function Home() {
                 alt={selectedCert.title}
                 className="max-h-[55vh] w-auto object-contain border border-[#101D35]/10 bg-white"
               />
-              <p className="text-xs font-semibold text-[#183D66] mt-4">
+              <p className="text-sm font-semibold text-[#183D66] mt-4">
                 {selectedCert.membership}
               </p>
-              <p className="text-xs text-[#555E6B] text-center mt-1.5">
+              <p className="text-sm text-[#555E6B] text-center mt-1.5 leading-relaxed">
                 {selectedCert.description}
               </p>
             </div>

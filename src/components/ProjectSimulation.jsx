@@ -107,7 +107,6 @@ export default function ProjectSimulation({ embedded = false }) {
   const [notices, setNotices] = useState(INITIAL_NOTICES);
   const [queries, setQueries] = useState(INITIAL_QUERIES);
 
-  // Interactive prototype inputs (local state only — labelled clearly as simulation)
   const [querySubject, setQuerySubject] = useState('');
   const [queryDept, setQueryDept] = useState('Dept. of CSE');
   const [newNoticeTitle, setNewNoticeTitle] = useState('');
@@ -156,14 +155,14 @@ export default function ProjectSimulation({ embedded = false }) {
   return (
     <section
       id="group-project-simulation"
-      className="py-20 sm:py-28 bg-[#EFECE4] border-y border-[#101D35]/12"
+      className="py-16 sm:py-24 bg-[#EFECE4] border-y border-[#101D35]/12"
     >
       <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10">
         {/* Header & Clear Prototype Label */}
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 pb-10 border-b border-[#101D35]/12">
           <div className="max-w-3xl">
-            <div className="inline-flex items-center gap-2 bg-[#101D35] text-[#C6A46A] px-3.5 py-1.5 text-[10px] uppercase tracking-[0.22em] font-semibold mb-4">
-              <Layers className="w-3.5 h-3.5" />
+            <div className="inline-flex items-center gap-2 bg-[#101D35] text-[#C6A46A] px-3.5 py-1.5 text-xs uppercase tracking-[0.18em] font-semibold mb-4">
+              <Layers className="w-4 h-4 shrink-0" />
               <span>Academic Prototype · Demonstration Data Only</span>
             </div>
             <SectionHeading
@@ -176,7 +175,7 @@ export default function ProjectSimulation({ embedded = false }) {
           {embedded && (
             <Link
               to="/project-simulation"
-              className="shrink-0 inline-flex items-center gap-2 bg-[#183D66] hover:bg-[#101D35] text-white text-xs font-semibold uppercase tracking-[0.16em] px-6 py-3.5 transition-colors"
+              className="shrink-0 inline-flex items-center justify-center gap-2 bg-[#183D66] hover:bg-[#101D35] text-white text-xs sm:text-sm font-semibold uppercase tracking-[0.14em] px-6 py-3.5 transition-colors self-start lg:self-auto"
             >
               <span>Open Full Simulation Page</span>
               <ArrowRight className="w-4 h-4 text-[#C6A46A]" />
@@ -186,21 +185,21 @@ export default function ProjectSimulation({ embedded = false }) {
 
         {/* Main Concept: 9 Core Modules */}
         <div className="mt-12">
-          <p className="text-[11px] uppercase tracking-[0.2em] text-[#183D66] font-semibold mb-5">
+          <p className="text-xs sm:text-sm uppercase tracking-[0.18em] text-[#183D66] font-semibold mb-5">
             Proposed System Architecture — 9 Core Modules
           </p>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
             {CONCEPT_MODULES.map((m) => (
               <div
                 key={m.num}
-                className="bg-white border border-[#101D35]/10 p-5 flex items-start gap-4"
+                className="bg-white border border-[#101D35]/10 p-5 sm:p-6 flex items-start gap-4"
               >
-                <span className="font-serif text-xl text-[#C6A46A] font-semibold shrink-0">
+                <span className="font-serif text-2xl text-[#C6A46A] font-semibold shrink-0">
                   {m.num}
                 </span>
                 <div>
-                  <h3 className="font-serif text-base text-[#101D35] font-medium">{m.title}</h3>
-                  <p className="text-xs text-[#555E6B] mt-1 leading-relaxed">{m.desc}</p>
+                  <h3 className="font-serif text-lg text-[#101D35] font-medium">{m.title}</h3>
+                  <p className="text-sm text-[#555E6B] mt-1.5 leading-relaxed">{m.desc}</p>
                 </div>
               </div>
             ))}
@@ -210,17 +209,17 @@ export default function ProjectSimulation({ embedded = false }) {
         {/* Interactive Role-Based Dashboard Preview */}
         <div className="mt-14 bg-white border border-[#101D35]/15 shadow-lg overflow-hidden">
           {/* Top Simulation Toolbar */}
-          <div className="bg-[#101D35] text-white px-5 sm:px-8 py-4 flex flex-col md:flex-row md:items-center justify-between gap-4">
+          <div className="bg-[#101D35] text-white px-5 sm:px-8 py-5 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
             <div>
-              <p className="text-[10px] uppercase tracking-[0.2em] text-[#C6A46A] font-semibold">
+              <p className="text-xs uppercase tracking-[0.18em] text-[#C6A46A] font-semibold">
                 Interactive Conceptual Preview (Demonstration Data)
               </p>
-              <h3 className="font-serif text-lg sm:text-xl text-white">
+              <h3 className="font-serif text-xl sm:text-2xl text-white mt-0.5">
                 Select User Role to Preview Interface
               </h3>
             </div>
 
-            <div className="inline-flex bg-white/10 p-1 gap-1 self-start md:self-auto" role="tablist">
+            <div className="flex flex-wrap sm:inline-flex bg-white/10 p-1 gap-1 w-full lg:w-auto" role="tablist">
               {[
                 { id: 'student', label: 'Student', icon: GraduationCap },
                 { id: 'faculty', label: 'Faculty', icon: UserCheck },
@@ -235,13 +234,13 @@ export default function ProjectSimulation({ embedded = false }) {
                     role="tab"
                     aria-selected={active}
                     onClick={() => setRole(tab.id)}
-                    className={`inline-flex items-center gap-2 px-4 py-2 text-xs font-semibold uppercase tracking-[0.12em] transition-colors ${
+                    className={`flex-1 sm:flex-initial justify-center inline-flex items-center gap-2 px-4 py-2.5 text-xs sm:text-sm font-semibold uppercase tracking-[0.1em] transition-colors ${
                       active
                         ? 'bg-[#C6A46A] text-[#101D35]'
-                        : 'text-white/80 hover:text-white hover:bg-white/5'
+                        : 'text-white/85 hover:text-white hover:bg-white/5'
                     }`}
                   >
-                    <Icon className="w-3.5 h-3.5" />
+                    <Icon className="w-4 h-4" />
                     <span>{tab.label}</span>
                   </button>
                 );
@@ -250,58 +249,58 @@ export default function ProjectSimulation({ embedded = false }) {
           </div>
 
           {demoFeedback && (
-            <div className="bg-[#183D66] text-white px-6 py-2.5 text-xs flex items-center gap-2">
+            <div className="bg-[#183D66] text-white px-6 py-3 text-sm flex items-center gap-2">
               <CheckCircle2 className="w-4 h-4 text-[#C6A46A] shrink-0" />
               <span>{demoFeedback}</span>
             </div>
           )}
 
           {/* Role-Specific Dashboard Body */}
-          <div className="p-5 sm:p-8 grid grid-cols-1 lg:grid-cols-12 gap-8">
+          <div className="p-5 sm:p-8 grid grid-cols-1 xl:grid-cols-12 gap-8">
             {/* Left 7 cols: Role Workspace */}
-            <div className="lg:col-span-7 space-y-6">
+            <div className="xl:col-span-7 space-y-6">
               {role === 'student' && (
                 <>
                   <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
                     <div className="bg-[#F7F6F2] border border-[#101D35]/10 p-4">
-                      <p className="text-[10px] uppercase tracking-[0.16em] text-[#555E6B]">
+                      <p className="text-xs uppercase tracking-[0.14em] text-[#555E6B]">
                         Unread Notices (Demo)
                       </p>
-                      <p className="font-serif text-2xl text-[#101D35] mt-1">{notices.length}</p>
+                      <p className="font-serif text-2xl sm:text-3xl text-[#101D35] mt-1">{notices.length}</p>
                     </div>
                     <div className="bg-[#F7F6F2] border border-[#101D35]/10 p-4">
-                      <p className="text-[10px] uppercase tracking-[0.16em] text-[#555E6B]">
+                      <p className="text-xs uppercase tracking-[0.14em] text-[#555E6B]">
                         Upcoming Events (Demo)
                       </p>
-                      <p className="font-serif text-2xl text-[#101D35] mt-1">3</p>
+                      <p className="font-serif text-2xl sm:text-3xl text-[#101D35] mt-1">3</p>
                     </div>
                     <div className="bg-[#F7F6F2] border border-[#101D35]/10 p-4">
-                      <p className="text-[10px] uppercase tracking-[0.16em] text-[#555E6B]">
+                      <p className="text-xs uppercase tracking-[0.14em] text-[#555E6B]">
                         Active Queries (Demo)
                       </p>
-                      <p className="font-serif text-2xl text-[#101D35] mt-1">{queries.length}</p>
+                      <p className="font-serif text-2xl sm:text-3xl text-[#101D35] mt-1">{queries.length}</p>
                     </div>
                   </div>
 
                   {/* Faculty Messages & Upcoming Events */}
-                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                  <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
                     <div className="border border-[#101D35]/10 p-5">
-                      <h4 className="font-serif text-base text-[#101D35] flex items-center gap-2 mb-3">
+                      <h4 className="font-serif text-lg text-[#101D35] flex items-center gap-2 mb-3">
                         <MessageSquare className="w-4 h-4 text-[#C6A46A]" />
                         Sample Faculty Messages
                       </h4>
-                      <ul className="space-y-3 text-xs">
-                        <li className="pb-2.5 border-b border-[#101D35]/10">
+                      <ul className="space-y-3 text-sm">
+                        <li className="pb-3 border-b border-[#101D35]/10">
                           <p className="font-semibold text-[#101D35]">
                             Dr. Faculty Advisor (Sample)
                           </p>
-                          <p className="text-[#555E6B] mt-0.5">
+                          <p className="text-[#555E6B] mt-0.5 leading-relaxed">
                             &ldquo;Please submit your lab record index prior to Friday&apos;s evaluation.&rdquo;
                           </p>
                         </li>
                         <li>
                           <p className="font-semibold text-[#101D35]">SD&amp;P Coordinator (Sample)</p>
-                          <p className="text-[#555E6B] mt-0.5">
+                          <p className="text-[#555E6B] mt-0.5 leading-relaxed">
                             &ldquo;Aptitude practice test slot assigned for Batch A at 2:30 PM.&rdquo;
                           </p>
                         </li>
@@ -309,12 +308,12 @@ export default function ProjectSimulation({ embedded = false }) {
                     </div>
 
                     <div className="border border-[#101D35]/10 p-5">
-                      <h4 className="font-serif text-base text-[#101D35] flex items-center gap-2 mb-3">
+                      <h4 className="font-serif text-lg text-[#101D35] flex items-center gap-2 mb-3">
                         <CalendarDays className="w-4 h-4 text-[#C6A46A]" />
                         Sample Upcoming Events
                       </h4>
-                      <ul className="space-y-3 text-xs">
-                        <li className="pb-2.5 border-b border-[#101D35]/10">
+                      <ul className="space-y-3 text-sm">
+                        <li className="pb-3 border-b border-[#101D35]/10">
                           <p className="font-semibold text-[#101D35]">Technical Seminar Series</p>
                           <p className="text-[#555E6B]">18 Oct · Auditorium (Sample Entry)</p>
                         </li>
@@ -328,7 +327,7 @@ export default function ProjectSimulation({ embedded = false }) {
 
                   {/* Student Query Submission Prototype */}
                   <div className="bg-[#F7F6F2] border border-[#101D35]/10 p-5">
-                    <h4 className="font-serif text-base text-[#101D35] mb-3">
+                    <h4 className="font-serif text-lg text-[#101D35] mb-3">
                       Student Queries &amp; Feedback (Prototype Form)
                     </h4>
                     <form onSubmit={handleQuerySubmit} className="grid grid-cols-1 sm:grid-cols-12 gap-3">
@@ -336,7 +335,7 @@ export default function ProjectSimulation({ embedded = false }) {
                         value={queryDept}
                         onChange={(e) => setQueryDept(e.target.value)}
                         aria-label="Select target department"
-                        className="sm:col-span-4 bg-white border border-[#101D35]/15 px-3 py-2 text-xs text-[#101D35]"
+                        className="sm:col-span-4 bg-white border border-[#101D35]/15 px-3 py-2.5 text-sm text-[#101D35]"
                       >
                         <option>Dept. of CSE</option>
                         <option>Dept. of MBA</option>
@@ -349,29 +348,29 @@ export default function ProjectSimulation({ embedded = false }) {
                         value={querySubject}
                         onChange={(e) => setQuerySubject(e.target.value)}
                         placeholder="Enter sample student query..."
-                        className="sm:col-span-6 bg-white border border-[#101D35]/15 px-3 py-2 text-xs text-[#101D35]"
+                        className="sm:col-span-6 bg-white border border-[#101D35]/15 px-3 py-2.5 text-sm text-[#101D35]"
                       />
                       <button
                         type="submit"
-                        className="sm:col-span-2 bg-[#101D35] hover:bg-[#183D66] text-white text-xs font-semibold uppercase tracking-wider px-3 py-2 inline-flex items-center justify-center gap-1"
+                        className="sm:col-span-2 bg-[#101D35] hover:bg-[#183D66] text-white text-xs sm:text-sm font-semibold uppercase tracking-wider px-3 py-2.5 inline-flex items-center justify-center gap-1.5"
                       >
-                        <Send className="w-3.5 h-3.5" />
+                        <Send className="w-4 h-4" />
                         <span>Send</span>
                       </button>
                     </form>
 
-                    <div className="mt-4 space-y-2">
+                    <div className="mt-4 space-y-2.5">
                       {queries.map((q) => (
                         <div
                           key={q.id}
-                          className="bg-white border border-[#101D35]/10 px-3.5 py-2.5 flex items-center justify-between gap-3 text-xs"
+                          className="bg-white border border-[#101D35]/10 px-4 py-3 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-sm"
                         >
                           <div>
                             <span className="font-semibold text-[#183D66] mr-2">{q.id}</span>
                             <span className="text-[#101D35] font-medium">{q.subject}</span>
                             <span className="text-[#555E6B] ml-2">({q.department})</span>
                           </div>
-                          <span className="px-2 py-0.5 bg-[#EFECE4] text-[#101D35] text-[10px] font-semibold uppercase shrink-0">
+                          <span className="px-2.5 py-1 bg-[#EFECE4] text-[#101D35] text-xs font-semibold uppercase self-start sm:self-auto shrink-0">
                             {q.status}
                           </span>
                         </div>
@@ -385,34 +384,34 @@ export default function ProjectSimulation({ embedded = false }) {
                 <>
                   <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
                     <div className="bg-[#F7F6F2] border border-[#101D35]/10 p-4">
-                      <p className="text-[10px] uppercase tracking-[0.16em] text-[#555E6B]">
+                      <p className="text-xs uppercase tracking-[0.14em] text-[#555E6B]">
                         Dept. Announcements
                       </p>
-                      <p className="font-serif text-2xl text-[#101D35] mt-1">12 (Demo)</p>
+                      <p className="font-serif text-2xl sm:text-3xl text-[#101D35] mt-1">12 (Demo)</p>
                     </div>
                     <div className="bg-[#F7F6F2] border border-[#101D35]/10 p-4">
-                      <p className="text-[10px] uppercase tracking-[0.16em] text-[#555E6B]">
+                      <p className="text-xs uppercase tracking-[0.14em] text-[#555E6B]">
                         Student Queries
                       </p>
-                      <p className="font-serif text-2xl text-[#101D35] mt-1">{queries.length} Open</p>
+                      <p className="font-serif text-2xl sm:text-3xl text-[#101D35] mt-1">{queries.length} Open</p>
                     </div>
                     <div className="bg-[#F7F6F2] border border-[#101D35]/10 p-4">
-                      <p className="text-[10px] uppercase tracking-[0.16em] text-[#555E6B]">
+                      <p className="text-xs uppercase tracking-[0.14em] text-[#555E6B]">
                         Academic Updates
                       </p>
-                      <p className="font-serif text-2xl text-[#101D35] mt-1">Synced</p>
+                      <p className="font-serif text-2xl sm:text-3xl text-[#101D35] mt-1">Synced</p>
                     </div>
                   </div>
 
                   <div className="border border-[#101D35]/10 p-5">
-                    <h4 className="font-serif text-base text-[#101D35] mb-3">
+                    <h4 className="font-serif text-lg text-[#101D35] mb-3">
                       Student Communication Queue (Sample Faculty View)
                     </h4>
-                    <div className="space-y-2.5">
+                    <div className="space-y-3">
                       {queries.map((q) => (
                         <div
                           key={q.id}
-                          className="p-3 bg-[#F7F6F2] border border-[#101D35]/10 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs"
+                          className="p-4 bg-[#F7F6F2] border border-[#101D35]/10 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-sm"
                         >
                           <div>
                             <p className="font-semibold text-[#101D35]">
@@ -422,7 +421,7 @@ export default function ProjectSimulation({ embedded = false }) {
                               {q.student} · Routed to {q.department}
                             </p>
                           </div>
-                          <span className="text-[10px] uppercase tracking-wider font-semibold text-[#183D66] bg-white px-2.5 py-1 border border-[#101D35]/10 self-start">
+                          <span className="text-xs uppercase tracking-wider font-semibold text-[#183D66] bg-white px-3 py-1 border border-[#101D35]/10 self-start">
                             {q.status}
                           </span>
                         </div>
@@ -431,7 +430,7 @@ export default function ProjectSimulation({ embedded = false }) {
                   </div>
 
                   <div className="bg-[#F7F6F2] border border-[#101D35]/10 p-5">
-                    <h4 className="font-serif text-base text-[#101D35] mb-3">
+                    <h4 className="font-serif text-lg text-[#101D35] mb-3">
                       Post Sample Departmental Announcement
                     </h4>
                     <form onSubmit={handleNoticePublish} className="grid grid-cols-1 sm:grid-cols-12 gap-3">
@@ -439,7 +438,7 @@ export default function ProjectSimulation({ embedded = false }) {
                         value={newNoticeCat}
                         onChange={(e) => setNewNoticeCat(e.target.value)}
                         aria-label="Select notice category"
-                        className="sm:col-span-4 bg-white border border-[#101D35]/15 px-3 py-2 text-xs text-[#101D35]"
+                        className="sm:col-span-4 bg-white border border-[#101D35]/15 px-3 py-2.5 text-sm text-[#101D35]"
                       >
                         <option>Academic</option>
                         <option>Examinations</option>
@@ -450,11 +449,11 @@ export default function ProjectSimulation({ embedded = false }) {
                         value={newNoticeTitle}
                         onChange={(e) => setNewNoticeTitle(e.target.value)}
                         placeholder="Draft sample departmental notice..."
-                        className="sm:col-span-6 bg-white border border-[#101D35]/15 px-3 py-2 text-xs text-[#101D35]"
+                        className="sm:col-span-6 bg-white border border-[#101D35]/15 px-3 py-2.5 text-sm text-[#101D35]"
                       />
                       <button
                         type="submit"
-                        className="sm:col-span-2 bg-[#183D66] hover:bg-[#101D35] text-white text-xs font-semibold uppercase tracking-wider px-3 py-2"
+                        className="sm:col-span-2 bg-[#183D66] hover:bg-[#101D35] text-white text-xs sm:text-sm font-semibold uppercase tracking-wider px-3 py-2.5"
                       >
                         Post
                       </button>
@@ -467,22 +466,22 @@ export default function ProjectSimulation({ embedded = false }) {
                 <>
                   <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
                     <div className="bg-[#F7F6F2] border border-[#101D35]/10 p-4">
-                      <p className="text-[10px] uppercase tracking-[0.16em] text-[#555E6B]">
+                      <p className="text-xs uppercase tracking-[0.14em] text-[#555E6B]">
                         Active Channels
                       </p>
-                      <p className="font-serif text-2xl text-[#101D35] mt-1">9 Depts (Demo)</p>
+                      <p className="font-serif text-2xl sm:text-3xl text-[#101D35] mt-1">9 Depts</p>
                     </div>
                     <div className="bg-[#F7F6F2] border border-[#101D35]/10 p-4">
-                      <p className="text-[10px] uppercase tracking-[0.16em] text-[#555E6B]">
+                      <p className="text-xs uppercase tracking-[0.14em] text-[#555E6B]">
                         Published Circulars
                       </p>
-                      <p className="font-serif text-2xl text-[#101D35] mt-1">{notices.length}</p>
+                      <p className="font-serif text-2xl sm:text-3xl text-[#101D35] mt-1">{notices.length}</p>
                     </div>
                     <div className="bg-[#F7F6F2] border border-[#101D35]/10 p-4">
-                      <p className="text-[10px] uppercase tracking-[0.16em] text-[#555E6B]">
+                      <p className="text-xs uppercase tracking-[0.14em] text-[#555E6B]">
                         Broadcast Health
                       </p>
-                      <p className="font-serif text-2xl text-[#183D66] mt-1">Prototype Ready</p>
+                      <p className="font-serif text-2xl sm:text-3xl text-[#183D66] mt-1">Ready</p>
                     </div>
                   </div>
 
@@ -490,12 +489,12 @@ export default function ProjectSimulation({ embedded = false }) {
                   <div className="border border-[#101D35]/10 overflow-x-auto">
                     <div className="px-5 py-3.5 bg-[#F7F6F2] border-b border-[#101D35]/10 flex items-center gap-2">
                       <Building2 className="w-4 h-4 text-[#183D66]" />
-                      <h4 className="font-serif text-base text-[#101D35]">
+                      <h4 className="font-serif text-lg text-[#101D35]">
                         Department-Wise Communication Overview (Sample Data)
                       </h4>
                     </div>
-                    <table className="w-full text-left text-xs">
-                      <thead className="bg-white border-b border-[#101D35]/10 text-[#555E6B] uppercase tracking-wider">
+                    <table className="w-full text-left text-sm min-w-[480px]">
+                      <thead className="bg-white border-b border-[#101D35]/10 text-[#555E6B] text-xs uppercase tracking-wider">
                         <tr>
                           <th className="px-4 py-3">Department / Unit</th>
                           <th className="px-4 py-3">Sample Notices</th>
@@ -510,7 +509,7 @@ export default function ProjectSimulation({ embedded = false }) {
                             <td className="px-4 py-3 text-[#555E6B]">{row.notices}</td>
                             <td className="px-4 py-3 text-[#555E6B]">{row.openQueries}</td>
                             <td className="px-4 py-3">
-                              <span className="px-2 py-0.5 bg-[#EFECE4] text-[#183D66] font-semibold">
+                              <span className="px-2.5 py-0.5 bg-[#EFECE4] text-[#183D66] text-xs font-semibold">
                                 {row.sync}
                               </span>
                             </td>
@@ -522,7 +521,7 @@ export default function ProjectSimulation({ embedded = false }) {
 
                   {/* Admin Notice Management */}
                   <div className="bg-[#F7F6F2] border border-[#101D35]/10 p-5">
-                    <h4 className="font-serif text-base text-[#101D35] mb-3">
+                    <h4 className="font-serif text-lg text-[#101D35] mb-3">
                       Institutional Notice Management (Prototype Publisher)
                     </h4>
                     <form onSubmit={handleNoticePublish} className="grid grid-cols-1 sm:grid-cols-12 gap-3">
@@ -530,7 +529,7 @@ export default function ProjectSimulation({ embedded = false }) {
                         value={newNoticeCat}
                         onChange={(e) => setNewNoticeCat(e.target.value)}
                         aria-label="Select notice category"
-                        className="sm:col-span-4 bg-white border border-[#101D35]/15 px-3 py-2 text-xs text-[#101D35]"
+                        className="sm:col-span-4 bg-white border border-[#101D35]/15 px-3 py-2.5 text-sm text-[#101D35]"
                       >
                         <option>Administration</option>
                         <option>Academic</option>
@@ -543,11 +542,11 @@ export default function ProjectSimulation({ embedded = false }) {
                         value={newNoticeTitle}
                         onChange={(e) => setNewNoticeTitle(e.target.value)}
                         placeholder="Publish sample institutional circular..."
-                        className="sm:col-span-6 bg-white border border-[#101D35]/15 px-3 py-2 text-xs text-[#101D35]"
+                        className="sm:col-span-6 bg-white border border-[#101D35]/15 px-3 py-2.5 text-sm text-[#101D35]"
                       />
                       <button
                         type="submit"
-                        className="sm:col-span-2 bg-[#101D35] hover:bg-[#183D66] text-white text-xs font-semibold uppercase tracking-wider px-3 py-2"
+                        className="sm:col-span-2 bg-[#101D35] hover:bg-[#183D66] text-white text-xs sm:text-sm font-semibold uppercase tracking-wider px-3 py-2.5"
                       >
                         Publish
                       </button>
@@ -558,27 +557,27 @@ export default function ProjectSimulation({ embedded = false }) {
             </div>
 
             {/* Right 5 cols: Interactive Digital Notice Board */}
-            <div className="lg:col-span-5 bg-[#F7F6F2] border border-[#101D35]/12 p-5 sm:p-6 flex flex-col">
-              <div className="flex items-center justify-between gap-2 mb-4">
-                <h4 className="font-serif text-lg text-[#101D35] flex items-center gap-2">
+            <div className="xl:col-span-5 bg-[#F7F6F2] border border-[#101D35]/12 p-5 sm:p-6 flex flex-col">
+              <div className="flex flex-wrap items-center justify-between gap-2 mb-4">
+                <h4 className="font-serif text-xl text-[#101D35] flex items-center gap-2">
                   <Bell className="w-4 h-4 text-[#C6A46A]" />
                   Digital Notice Board
                 </h4>
-                <span className="text-[10px] uppercase tracking-widest bg-white border border-[#101D35]/15 px-2 py-0.5 text-[#555E6B]">
+                <span className="text-xs uppercase tracking-wider bg-white border border-[#101D35]/15 px-2.5 py-0.5 text-[#555E6B]">
                   Sample Feed
                 </span>
               </div>
 
               {/* Category Filters */}
-              <div className="flex flex-wrap items-center gap-1.5 mb-4">
-                <Filter className="w-3.5 h-3.5 text-[#555E6B] mr-1" />
+              <div className="flex flex-wrap items-center gap-2 mb-4">
+                <Filter className="w-4 h-4 text-[#555E6B] mr-0.5" />
                 {['All', 'Academic', 'Examinations', 'Events', 'Placement', 'Administration'].map(
                   (cat) => (
                     <button
                       key={cat}
                       type="button"
                       onClick={() => setNoticeCategory(cat)}
-                      className={`px-2.5 py-1 text-[11px] font-medium transition-colors border ${
+                      className={`px-3 py-1.5 text-xs font-medium transition-colors border ${
                         noticeCategory === cat
                           ? 'bg-[#101D35] text-white border-[#101D35]'
                           : 'bg-white text-[#252A32] border-[#101D35]/15 hover:border-[#183D66]'
@@ -590,25 +589,25 @@ export default function ProjectSimulation({ embedded = false }) {
                 )}
               </div>
 
-              <div className="space-y-3 flex-1 overflow-y-auto max-h-[380px] pr-1">
+              <div className="space-y-3 flex-1 overflow-y-auto max-h-[420px] pr-1">
                 {filteredNotices.map((item) => (
                   <div
                     key={item.id}
                     className="bg-white border border-[#101D35]/10 p-4 space-y-1.5"
                   >
-                    <div className="flex items-center justify-between gap-2 text-[10px] uppercase tracking-wider">
+                    <div className="flex flex-wrap items-center justify-between gap-2 text-xs uppercase tracking-wider">
                       <span className="text-[#183D66] font-semibold">{item.category}</span>
                       <span className="text-[#555E6B]">{item.date}</span>
                     </div>
-                    <p className="text-sm font-medium text-[#101D35] leading-snug">{item.title}</p>
-                    <p className="text-[11px] text-[#555E6B]">
+                    <p className="text-sm sm:text-base font-medium text-[#101D35] leading-snug">{item.title}</p>
+                    <p className="text-xs sm:text-sm text-[#555E6B]">
                       {item.department} · {item.author}
                     </p>
                   </div>
                 ))}
               </div>
 
-              <div className="mt-4 pt-3 border-t border-[#101D35]/10 flex items-start gap-2 text-[11px] text-[#555E6B]">
+              <div className="mt-4 pt-3 border-t border-[#101D35]/10 flex items-start gap-2.5 text-xs sm:text-sm text-[#555E6B]">
                 <AlertCircle className="w-4 h-4 text-[#183D66] shrink-0 mt-0.5" />
                 <span>
                   Prototype notice: Interactive posts remain in your browser session only. For

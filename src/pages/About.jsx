@@ -16,16 +16,16 @@ export default function About() {
 
       {/* Institutional Story */}
       <section className="py-16 sm:py-24 bg-[#F7F6F2]">
-        <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
           <div className="lg:col-span-6 space-y-5">
             <SectionHeading
               eyebrow="Heritage & Evolution"
               title="From a Pioneer B-School in 2007 to a Multidisciplinary Technical & Management Hub"
             />
-            <p className="text-sm sm:text-base text-[#555E6B] leading-relaxed">
+            <p className="text-base sm:text-[17px] text-[#555E6B] leading-relaxed">
               {INSTITUTION.aboutSummary}
             </p>
-            <p className="text-sm sm:text-base text-[#555E6B] leading-relaxed">
+            <p className="text-base sm:text-[17px] text-[#555E6B] leading-relaxed">
               Founded in 2007 with the AICTE-approved Post Graduate Diploma in Management (PGDM),
               IIMT achieved a historic milestone in 2024 upon coming under the affiliation of Biju
               Patnaik University of Technology (BPUT), Rourkela, Odisha, introducing full-time MBA
@@ -35,14 +35,14 @@ export default function About() {
             <div className="pt-2 flex flex-wrap gap-6">
               <Link
                 to="/vision-mission"
-                className="editorial-link text-xs font-semibold uppercase tracking-[0.16em] text-[#183D66]"
+                className="editorial-link text-xs sm:text-sm font-semibold uppercase tracking-[0.15em] text-[#183D66]"
               >
                 <span>Read Vision &amp; Mission</span>
                 <ArrowRight className="w-4 h-4 text-[#C6A46A]" />
               </Link>
               <Link
                 to="/achievements"
-                className="editorial-link text-xs font-semibold uppercase tracking-[0.16em] text-[#101D35]"
+                className="editorial-link text-xs sm:text-sm font-semibold uppercase tracking-[0.15em] text-[#101D35]"
               >
                 <span>View MoUs &amp; Achievements</span>
                 <ArrowRight className="w-4 h-4 text-[#C6A46A]" />
@@ -50,7 +50,7 @@ export default function About() {
             </div>
           </div>
 
-          <div className="lg:col-span-6 grid grid-cols-2 gap-4">
+          <div className="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
             <img
               src="/images/campus/campus6.jpg"
               alt="IIMT Campus Building"
@@ -59,7 +59,7 @@ export default function About() {
             <img
               src="/images/campus/lib1.jpg"
               alt="IIMT Library"
-              className="w-full h-64 object-cover border border-[#101D35]/10 mt-6"
+              className="w-full h-64 object-cover border border-[#101D35]/10 sm:mt-6"
             />
           </div>
         </div>
@@ -79,7 +79,7 @@ export default function About() {
                 key={leader.name}
                 className="bg-[#F7F6F2] border border-[#101D35]/10 p-6 sm:p-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start"
               >
-                <div className="lg:col-span-3">
+                <div className="lg:col-span-3 max-w-xs">
                   <div className="aspect-[4/5] bg-white border border-[#101D35]/10 overflow-hidden">
                     <img
                       src={leader.image}
@@ -87,11 +87,11 @@ export default function About() {
                       className="w-full h-full object-cover"
                     />
                   </div>
-                  <p className="text-[10px] uppercase tracking-[0.2em] text-[#C6A46A] font-semibold mt-4">
+                  <p className="text-xs uppercase tracking-[0.18em] text-[#C6A46A] font-semibold mt-4">
                     {leader.role}
                   </p>
-                  <h3 className="font-serif text-xl text-[#101D35] mt-1">{leader.name}</h3>
-                  <p className="text-xs text-[#555E6B] mt-1">{leader.credentials}</p>
+                  <h3 className="font-serif text-xl sm:text-2xl text-[#101D35] mt-1">{leader.name}</h3>
+                  <p className="text-xs sm:text-sm text-[#555E6B] mt-1">{leader.credentials}</p>
                 </div>
 
                 <div className="lg:col-span-9 space-y-4">
@@ -99,7 +99,7 @@ export default function About() {
                     &ldquo;{leader.excerpt}&rdquo;
                   </blockquote>
                   {leader.fullMessage.map((para, i) => (
-                    <p key={i} className="text-sm sm:text-base text-[#555E6B] leading-relaxed">
+                    <p key={i} className="text-base sm:text-[17px] text-[#555E6B] leading-relaxed">
                       {para}
                     </p>
                   ))}
@@ -108,10 +108,10 @@ export default function About() {
                       href={leader.officialUrl}
                       target="_blank"
                       rel="noreferrer"
-                      className="editorial-link text-xs font-semibold uppercase tracking-[0.15em] text-[#183D66]"
+                      className="editorial-link text-xs sm:text-sm font-semibold uppercase tracking-[0.14em] text-[#183D66]"
                     >
                       <span>View Official Message Page</span>
-                      <ArrowUpRight className="w-3.5 h-3.5" />
+                      <ArrowUpRight className="w-4 h-4" />
                     </a>
                   </div>
                 </div>
@@ -139,7 +139,7 @@ export default function About() {
                 rel="noreferrer"
                 className="bg-white border border-[#101D35]/10 p-5 flex items-center justify-between gap-4 hover:border-[#183D66] transition-colors"
               >
-                <span className="text-sm font-medium text-[#101D35]">{doc.label}</span>
+                <span className="text-sm sm:text-base font-medium text-[#101D35]">{doc.label}</span>
                 <ArrowUpRight className="w-4 h-4 text-[#C6A46A] shrink-0" />
               </a>
             ))}

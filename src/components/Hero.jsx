@@ -152,7 +152,7 @@ export default function Hero() {
       });
 
       gsap.to(insetFrameRef.current, {
-        y: -24,
+        y: -20,
         ease: 'none',
         scrollTrigger: {
           trigger: heroRef.current,
@@ -192,19 +192,19 @@ export default function Hero() {
         </div>
       </div>
 
-      <div className="relative z-10 max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10 pt-10 sm:pt-14 lg:pt-16 pb-10">
+      <div className="relative z-10 max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10 pt-8 sm:pt-12 lg:pt-16 pb-10">
         {/* Top Editorial Masthead Row */}
         <div
           ref={metaRef}
-          className="flex flex-wrap items-center justify-between gap-4 pb-6 mb-8 sm:mb-12 border-b border-white/15"
+          className="flex flex-wrap items-center justify-between gap-3 pb-5 mb-8 sm:mb-12 border-b border-white/15"
         >
           <div className="flex items-center gap-3">
-            <span className="h-[1px] w-8 bg-[#C6A46A]" />
-            <span className="text-[11px] uppercase tracking-[0.24em] text-[#C6A46A] font-semibold">
+            <span className="h-[1px] w-6 sm:w-8 bg-[#C6A46A] shrink-0" />
+            <span className="text-xs sm:text-[13px] uppercase tracking-[0.18em] text-[#C6A46A] font-semibold">
               Interscience Institute of Management &amp; Technology · Est. 2007
             </span>
           </div>
-          <div className="flex items-center gap-4 text-[11px] uppercase tracking-[0.2em] text-white/70 font-medium">
+          <div className="flex items-center gap-3 text-xs sm:text-[13px] uppercase tracking-[0.16em] text-white/75 font-medium">
             <span>Kantabada, Bhubaneswar</span>
             <span className="text-[#C6A46A]" aria-hidden="true">
               /
@@ -217,7 +217,7 @@ export default function Hero() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
           {/* Left 7 Cols — Monumental Typography & Actions */}
           <div className="lg:col-span-7 lg:pr-6">
-            <h1 className="font-serif text-[2.65rem] sm:text-6xl xl:text-[4.55rem] leading-[1.03] tracking-[-0.02em] font-medium text-white">
+            <h1 className="font-serif text-[2.25rem] sm:text-5xl md:text-6xl xl:text-[4.55rem] leading-[1.06] tracking-[-0.02em] font-medium text-white">
               <span className="block overflow-hidden pb-1">
                 <span
                   ref={(el) => {
@@ -262,19 +262,19 @@ export default function Hero() {
 
             <div
               ref={bodyRef}
-              className="mt-7 sm:mt-9 pl-5 border-l-2 border-[#C6A46A] max-w-xl"
+              className="mt-6 sm:mt-8 pl-4 sm:pl-5 border-l-2 border-[#C6A46A] max-w-xl"
             >
-              <p className="text-base sm:text-lg text-[#F7F6F2]/85 leading-relaxed font-light">
+              <p className="text-base sm:text-lg text-[#F7F6F2]/90 leading-relaxed font-light">
                 Empowering the next generation through quality education, innovation,
                 professional development, and industry-oriented learning across Engineering,
                 Management, and Computer Applications.
               </p>
             </div>
 
-            <div ref={ctaRef} className="mt-9 flex flex-wrap items-center gap-4 sm:gap-5">
+            <div ref={ctaRef} className="mt-8 sm:mt-9 flex flex-wrap items-center gap-3.5 sm:gap-5">
               <Link
                 to="/about"
-                className="group inline-flex items-center gap-3 bg-[#C6A46A] hover:bg-[#D9BE8C] text-[#101D35] text-xs font-semibold uppercase tracking-[0.18em] px-7 py-4 transition-all duration-300"
+                className="group inline-flex items-center gap-2.5 bg-[#C6A46A] hover:bg-[#D9BE8C] text-[#101D35] text-xs sm:text-sm font-semibold uppercase tracking-[0.16em] px-6 sm:px-7 py-3.5 sm:py-4 transition-all duration-300"
               >
                 <span>Explore IIMT</span>
                 <ArrowRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" />
@@ -282,7 +282,7 @@ export default function Hero() {
 
               <Link
                 to="/academics"
-                className="group inline-flex items-center gap-3 bg-white/5 hover:bg-white text-white hover:text-[#101D35] border border-white/30 text-xs font-semibold uppercase tracking-[0.18em] px-7 py-4 transition-all duration-300"
+                className="group inline-flex items-center gap-2.5 bg-white/5 hover:bg-white text-white hover:text-[#101D35] border border-white/30 text-xs sm:text-sm font-semibold uppercase tracking-[0.16em] px-6 sm:px-7 py-3.5 sm:py-4 transition-all duration-300"
               >
                 <span>Explore Programs</span>
                 <ArrowRight className="w-4 h-4 text-[#C6A46A] group-hover:text-[#101D35] transition-transform duration-300 group-hover:translate-x-1" />
@@ -290,19 +290,19 @@ export default function Hero() {
 
               <a
                 href="#institutional-intro"
-                className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.16em] text-white/75 hover:text-[#C6A46A] transition-colors py-2 ml-0 sm:ml-2"
+                className="inline-flex items-center gap-2 text-xs sm:text-sm font-semibold uppercase tracking-[0.14em] text-white/80 hover:text-[#C6A46A] transition-colors py-2 ml-0 sm:ml-2"
               >
                 <PlayCircle className="w-4 h-4 text-[#C6A46A]" />
                 <span>Scroll Tour</span>
-                <ArrowDown className="w-3.5 h-3.5" />
+                <ArrowDown className="w-4 h-4" />
               </a>
             </div>
           </div>
 
           {/* Right 5 Cols — Curated Photographic Stage */}
           <div className="lg:col-span-5 relative">
-            <div className="relative pb-10 sm:pb-12">
-              {/* Primary Architectural Photograph (crisp ivory frame on navy stage) */}
+            <div className="relative md:pb-12">
+              {/* Primary Architectural Photograph */}
               <div
                 ref={mainFrameRef}
                 className="relative aspect-[4/3] sm:aspect-[5/4] bg-[#091120] overflow-hidden border-4 border-[#F7F6F2]/90 shadow-2xl"
@@ -313,22 +313,22 @@ export default function Hero() {
                   alt={current.caption}
                   className="w-full h-full object-cover"
                 />
-                <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#101D35]/95 via-[#101D35]/55 to-transparent pt-12 pb-4 px-5 flex items-end justify-between gap-4">
+                <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#101D35]/95 via-[#101D35]/60 to-transparent pt-12 pb-4 px-5 flex items-end justify-between gap-4">
                   <div>
-                    <p className="text-[10px] uppercase tracking-[0.2em] text-[#C6A46A] font-semibold">
+                    <p className="text-xs uppercase tracking-[0.18em] text-[#C6A46A] font-semibold">
                       Plate {current.id} · {current.label}
                     </p>
-                    <p className="text-xs sm:text-sm text-white font-medium mt-0.5">
+                    <p className="text-sm text-white font-medium mt-0.5">
                       {current.caption}
                     </p>
                   </div>
                 </div>
               </div>
 
-              {/* Overlapping Secondary Inset Frame */}
+              {/* Overlapping Secondary Inset Frame (safe inward offset on tablet) */}
               <div
                 ref={insetFrameRef}
-                className="hidden sm:block absolute -left-8 bottom-0 w-48 lg:w-52 bg-[#F7F6F2] p-2 border border-white/40 shadow-2xl z-20"
+                className="hidden md:block absolute left-3 lg:-left-6 bottom-0 w-48 lg:w-52 bg-[#F7F6F2] p-2 border border-white/40 shadow-2xl z-20"
               >
                 <div className="aspect-[16/10] overflow-hidden bg-[#101D35]">
                   <img
@@ -338,7 +338,7 @@ export default function Hero() {
                   />
                 </div>
                 <div className="pt-2 pb-1 px-1 flex items-center justify-between gap-2">
-                  <span className="text-[10px] uppercase tracking-[0.14em] text-[#101D35] font-semibold truncate">
+                  <span className="text-[11px] uppercase tracking-[0.12em] text-[#101D35] font-semibold truncate">
                     {current.insetTitle}
                   </span>
                   <span className="h-1.5 w-1.5 bg-[#C6A46A] shrink-0" />
@@ -348,14 +348,14 @@ export default function Hero() {
               {/* Vertical Coordinate Tag */}
               <div
                 aria-hidden="true"
-                className="hidden xl:flex absolute -right-7 top-8 origin-top-left rotate-90 text-[10px] uppercase tracking-[0.24em] text-white/55 font-medium whitespace-nowrap"
+                className="hidden xl:flex absolute -right-7 top-8 origin-top-left rotate-90 text-[11px] uppercase tracking-[0.22em] text-white/60 font-medium whitespace-nowrap"
               >
                 20.24° N · 85.72° E · BHUBANESWAR
               </div>
             </div>
 
             {/* Interactive Plate Selector */}
-            <div className="mt-2 sm:pl-48 lg:pl-44 flex items-center justify-between gap-2 border-t border-white/15 pt-3">
+            <div className="mt-4 md:mt-2 md:pl-56 lg:pl-52 flex items-center justify-between gap-2 border-t border-white/15 pt-3">
               <div className="flex items-center gap-1.5">
                 {HERO_PLATES.map((plate, idx) => {
                   const active = idx === activePlate;
@@ -365,10 +365,10 @@ export default function Hero() {
                       type="button"
                       onClick={() => setActivePlate(idx)}
                       aria-label={`View campus plate ${plate.id}: ${plate.label}`}
-                      className={`px-2.5 py-1 text-[11px] font-semibold tracking-wider transition-colors ${
+                      className={`px-3 py-1.5 text-xs font-semibold tracking-wider transition-colors ${
                         active
                           ? 'bg-[#C6A46A] text-[#101D35]'
-                          : 'bg-white/5 text-white/70 hover:text-white'
+                          : 'bg-white/5 text-white/75 hover:text-white'
                       }`}
                     >
                       {plate.id}
@@ -376,7 +376,7 @@ export default function Hero() {
                   );
                 })}
               </div>
-              <span className="text-[11px] text-white/75 truncate">{current.label}</span>
+              <span className="text-xs sm:text-sm text-white/80 truncate">{current.label}</span>
             </div>
           </div>
         </div>
@@ -384,7 +384,7 @@ export default function Hero() {
         {/* Bottom 4-Column Architectural Index Strip */}
         <div
           ref={indexStripRef}
-          className="mt-12 sm:mt-16 pt-6 border-t border-white/15 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6"
+          className="mt-10 sm:mt-14 pt-6 border-t border-white/15 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6"
         >
           {HERO_INDEX.map((item) => (
             <Link
@@ -392,14 +392,14 @@ export default function Hero() {
               to={item.to}
               className="group flex items-start gap-3.5 hover:opacity-95 transition-opacity"
             >
-              <span className="font-serif italic text-lg text-[#C6A46A] leading-none pt-0.5">
+              <span className="font-serif italic text-xl text-[#C6A46A] leading-none pt-0.5">
                 {item.roman}.
               </span>
               <div>
-                <p className="text-[10px] uppercase tracking-[0.18em] text-white/60 font-semibold">
+                <p className="text-xs uppercase tracking-[0.16em] text-white/65 font-semibold">
                   {item.label}
                 </p>
-                <p className="text-sm font-medium text-white group-hover:text-[#C6A46A] mt-0.5 transition-colors">
+                <p className="text-sm sm:text-base font-medium text-white group-hover:text-[#C6A46A] mt-0.5 transition-colors">
                   {item.value}
                 </p>
               </div>

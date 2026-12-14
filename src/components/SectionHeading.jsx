@@ -11,7 +11,7 @@ export default function SectionHeading({
     <div className={`max-w-3xl ${alignClass}`}>
       {eyebrow && (
         <p
-          className={`text-[11px] uppercase tracking-[0.22em] font-semibold mb-3 ${
+          className={`text-xs sm:text-[13px] uppercase tracking-[0.2em] font-semibold mb-3 ${
             dark ? 'text-[#C6A46A]' : 'text-[#183D66]'
           }`}
         >
@@ -19,7 +19,7 @@ export default function SectionHeading({
         </p>
       )}
       <h2
-        className={`font-serif text-3xl sm:text-4xl lg:text-[2.65rem] leading-[1.15] font-medium ${
+        className={`font-serif text-3xl sm:text-4xl lg:text-[2.75rem] leading-[1.15] font-medium ${
           dark ? 'text-white' : 'text-[#101D35]'
         }`}
       >
@@ -27,8 +27,8 @@ export default function SectionHeading({
       </h2>
       {subtitle && (
         <p
-          className={`mt-4 text-sm sm:text-base leading-relaxed ${
-            dark ? 'text-white/75' : 'text-[#555E6B]'
+          className={`mt-4 text-base sm:text-[17px] leading-relaxed ${
+            dark ? 'text-white/80' : 'text-[#555E6B]'
           }`}
         >
           {subtitle}

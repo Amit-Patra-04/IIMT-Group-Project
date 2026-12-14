@@ -50,7 +50,7 @@ export default function SearchModal({ isOpen, onClose }) {
 
   return (
     <div
-      className="fixed inset-0 z-[90] bg-[#101D35]/75 backdrop-blur-sm flex items-start justify-center pt-16 sm:pt-24 px-4"
+      className="fixed inset-0 z-[90] bg-[#101D35]/75 backdrop-blur-sm flex items-start justify-center pt-12 sm:pt-20 px-4"
       onClick={onClose}
       role="dialog"
       aria-modal="true"
@@ -68,7 +68,7 @@ export default function SearchModal({ isOpen, onClose }) {
             value={query}
             onChange={(e) => setQuery(e.target.value)}
             placeholder="Search B.Tech, MBA, MCA, notices, AICTE EOA, faculty..."
-            className="w-full bg-transparent text-[#101D35] placeholder:text-[#555E6B] text-sm sm:text-base focus:outline-none"
+            className="w-full bg-transparent text-[#101D35] placeholder:text-[#555E6B] text-base focus:outline-none"
           />
           <button
             type="button"
@@ -83,8 +83,8 @@ export default function SearchModal({ isOpen, onClose }) {
         <div className="max-h-[65vh] overflow-y-auto p-5 space-y-6">
           {matchedPrograms.length > 0 && (
             <div>
-              <p className="text-[11px] uppercase tracking-[0.18em] text-[#183D66] font-semibold mb-2.5 flex items-center gap-2">
-                <BookOpen className="w-3.5 h-3.5 text-[#C6A46A]" />
+              <p className="text-xs uppercase tracking-[0.16em] text-[#183D66] font-semibold mb-2.5 flex items-center gap-2">
+                <BookOpen className="w-4 h-4 text-[#C6A46A]" />
                 Academic Programmes
               </p>
               <div className="divide-y divide-[#101D35]/10 bg-white border border-[#101D35]/10">
@@ -93,13 +93,13 @@ export default function SearchModal({ isOpen, onClose }) {
                     key={p.slug}
                     to={`/academics/${p.slug}`}
                     onClick={onClose}
-                    className="flex items-center justify-between px-4 py-3 hover:bg-[#F7F6F2] transition-colors group"
+                    className="flex items-center justify-between px-4 py-3.5 hover:bg-[#F7F6F2] transition-colors group"
                   >
                     <div>
-                      <p className="text-sm font-semibold text-[#101D35] group-hover:text-[#183D66]">
+                      <p className="text-sm sm:text-base font-semibold text-[#101D35] group-hover:text-[#183D66]">
                         {p.name}
                       </p>
-                      <p className="text-xs text-[#555E6B]">
+                      <p className="text-xs sm:text-sm text-[#555E6B]">
                         {p.level} · {p.duration} · Intake: {p.intake} Seats
                       </p>
                     </div>
@@ -112,8 +112,8 @@ export default function SearchModal({ isOpen, onClose }) {
 
           {matchedNotices.length > 0 && (
             <div>
-              <p className="text-[11px] uppercase tracking-[0.18em] text-[#183D66] font-semibold mb-2.5 flex items-center gap-2">
-                <Bell className="w-3.5 h-3.5 text-[#C6A46A]" />
+              <p className="text-xs uppercase tracking-[0.16em] text-[#183D66] font-semibold mb-2.5 flex items-center gap-2">
+                <Bell className="w-4 h-4 text-[#C6A46A]" />
                 Notices &amp; Approvals
               </p>
               <div className="divide-y divide-[#101D35]/10 bg-white border border-[#101D35]/10">
@@ -122,11 +122,11 @@ export default function SearchModal({ isOpen, onClose }) {
                     key={n.id}
                     to="/notices"
                     onClick={onClose}
-                    className="flex items-center justify-between px-4 py-3 hover:bg-[#F7F6F2] transition-colors"
+                    className="flex items-center justify-between px-4 py-3.5 hover:bg-[#F7F6F2] transition-colors"
                   >
                     <div>
-                      <p className="text-sm font-medium text-[#101D35]">{n.title}</p>
-                      <p className="text-xs text-[#555E6B]">
+                      <p className="text-sm sm:text-base font-medium text-[#101D35]">{n.title}</p>
+                      <p className="text-xs sm:text-sm text-[#555E6B]">
                         {n.category} · {n.date}
                       </p>
                     </div>
@@ -139,8 +139,8 @@ export default function SearchModal({ isOpen, onClose }) {
 
           {matchedDepts.length > 0 && (
             <div>
-              <p className="text-[11px] uppercase tracking-[0.18em] text-[#183D66] font-semibold mb-2.5 flex items-center gap-2">
-                <Building2 className="w-3.5 h-3.5 text-[#C6A46A]" />
+              <p className="text-xs uppercase tracking-[0.16em] text-[#183D66] font-semibold mb-2.5 flex items-center gap-2">
+                <Building2 className="w-4 h-4 text-[#C6A46A]" />
                 Departments &amp; Faculty
               </p>
               <div className="divide-y divide-[#101D35]/10 bg-white border border-[#101D35]/10">
@@ -149,11 +149,11 @@ export default function SearchModal({ isOpen, onClose }) {
                     key={d.department}
                     to="/faculty"
                     onClick={onClose}
-                    className="flex items-center justify-between px-4 py-3 hover:bg-[#F7F6F2] transition-colors"
+                    className="flex items-center justify-between px-4 py-3.5 hover:bg-[#F7F6F2] transition-colors"
                   >
                     <div>
-                      <p className="text-sm font-medium text-[#101D35]">{d.department}</p>
-                      <p className="text-xs text-[#555E6B]">HOD: {d.hod}</p>
+                      <p className="text-sm sm:text-base font-medium text-[#101D35]">{d.department}</p>
+                      <p className="text-xs sm:text-sm text-[#555E6B]">HOD: {d.hod}</p>
                     </div>
                     <ArrowRight className="w-4 h-4 text-[#C6A46A] shrink-0" />
                   </Link>
@@ -166,8 +166,8 @@ export default function SearchModal({ isOpen, onClose }) {
             matchedNotices.length === 0 &&
             matchedDepts.length === 0 && (
               <div className="text-center py-8 bg-white border border-[#101D35]/10">
-                <p className="text-sm font-medium text-[#101D35]">No matching institutional records found.</p>
-                <p className="text-xs text-[#555E6B] mt-1">
+                <p className="text-base font-medium text-[#101D35]">No matching institutional records found.</p>
+                <p className="text-sm text-[#555E6B] mt-1">
                   Try searching for B.Tech, MBA, MCA, AICTE, BPUT, or a department name.
                 </p>
               </div>

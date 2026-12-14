@@ -26,8 +26,8 @@ export default function Admissions() {
               />
 
               <div className="mt-8 bg-white border border-[#101D35]/10 overflow-x-auto">
-                <table className="w-full text-left text-sm">
-                  <thead className="bg-[#101D35] text-white text-xs uppercase tracking-wider">
+                <table className="w-full text-left text-sm sm:text-base min-w-[600px]">
+                  <thead className="bg-[#101D35] text-white text-xs sm:text-sm uppercase tracking-wider">
                     <tr>
                       <th className="px-5 py-3.5">Programme</th>
                       <th className="px-5 py-3.5">Level</th>
@@ -46,7 +46,7 @@ export default function Admissions() {
                         <td className="px-5 py-3.5">
                           <Link
                             to={`/academics/${p.slug}`}
-                            className="text-xs font-semibold text-[#183D66] hover:underline"
+                            className="text-xs sm:text-sm font-semibold text-[#183D66] hover:underline"
                           >
                             View
                           </Link>
@@ -69,12 +69,12 @@ export default function Admissions() {
               <div className="mt-8 grid grid-cols-1 md:grid-cols-2 gap-5">
                 {ENDOWMENT_AWARDS.map((aw) => (
                   <div key={aw.title} className="bg-white border border-[#101D35]/10 p-6">
-                    <div className="flex items-center gap-2 text-[10px] uppercase tracking-[0.18em] text-[#C6A46A] font-semibold mb-2">
-                      <Award className="w-3.5 h-3.5" />
+                    <div className="flex items-center gap-2 text-xs uppercase tracking-[0.16em] text-[#C6A46A] font-semibold mb-2">
+                      <Award className="w-4 h-4" />
                       <span>{aw.category}</span>
                     </div>
-                    <h3 className="font-serif text-lg text-[#101D35]">{aw.title}</h3>
-                    <p className="text-xs text-[#555E6B] mt-2 leading-relaxed">{aw.criteria}</p>
+                    <h3 className="font-serif text-xl text-[#101D35]">{aw.title}</h3>
+                    <p className="text-sm text-[#555E6B] mt-2 leading-relaxed">{aw.criteria}</p>
                   </div>
                 ))}
               </div>
@@ -84,11 +84,11 @@ export default function Admissions() {
           {/* Admissions Helpdesk Sidebar */}
           <aside className="lg:col-span-4 space-y-6">
             <div className="bg-[#101D35] text-white p-7 space-y-5">
-              <p className="text-[11px] uppercase tracking-[0.2em] text-[#C6A46A] font-semibold">
+              <p className="text-xs uppercase tracking-[0.18em] text-[#C6A46A] font-semibold">
                 Apply Online
               </p>
               <h3 className="font-serif text-2xl text-white">Admission Registration 2026–27</h3>
-              <p className="text-xs text-white/75 leading-relaxed">
+              <p className="text-sm text-white/80 leading-relaxed">
                 Complete your admission inquiry or registration directly on the official IIMT /
                 Interscience registration portal.
               </p>
@@ -96,30 +96,30 @@ export default function Admissions() {
                 href={INSTITUTION.portals.registration}
                 target="_blank"
                 rel="noreferrer"
-                className="w-full inline-flex items-center justify-center gap-2 bg-[#C6A46A] hover:bg-[#D9BE8C] text-[#101D35] font-semibold text-xs uppercase tracking-[0.16em] py-3.5 transition-colors"
+                className="w-full inline-flex items-center justify-center gap-2 bg-[#C6A46A] hover:bg-[#D9BE8C] text-[#101D35] font-semibold text-xs sm:text-sm uppercase tracking-[0.14em] py-3.5 transition-colors"
               >
                 <span>Open Official Registration</span>
                 <ArrowUpRight className="w-4 h-4" />
               </a>
 
-              <div className="pt-5 border-t border-white/10 space-y-3 text-xs">
-                <p className="text-[#C6A46A] uppercase tracking-wider font-semibold">
+              <div className="pt-5 border-t border-white/10 space-y-3 text-sm">
+                <p className="text-[#C6A46A] uppercase tracking-wider font-semibold text-xs">
                   Admissions Helpline
                 </p>
-                <p className="flex items-center gap-2 text-white/90">
-                  <Phone className="w-4 h-4 text-[#C6A46A]" />
+                <p className="flex items-center gap-2 text-white/95">
+                  <Phone className="w-4 h-4 text-[#C6A46A] shrink-0" />
                   <span>+91-7381067748 / 7381067752</span>
                 </p>
-                <p className="text-white/75">Email: admission@iimt.ac.in / info@iimt.ac.in</p>
+                <p className="text-white/80 break-all">Email: admission@iimt.ac.in / info@iimt.ac.in</p>
               </div>
             </div>
 
             <div className="bg-white border border-[#101D35]/10 p-6 space-y-3">
-              <h4 className="font-serif text-lg text-[#101D35] flex items-center gap-2">
+              <h4 className="font-serif text-xl text-[#101D35] flex items-center gap-2">
                 <FileText className="w-4 h-4 text-[#C6A46A]" />
                 Official Admission Documents
               </h4>
-              <ul className="space-y-2.5 text-xs">
+              <ul className="space-y-2.5 text-sm">
                 {[
                   { label: 'Govt. Approved Fee Structure (PDF)', url: 'https://www.iimt.ac.in/pdf/IIMT_Fee_Structure.pdf' },
                   { label: 'IIMT Information Brochure (PDF)', url: 'https://www.iimt.ac.in/pdf/InformationBrochure.pdf' },
@@ -132,13 +132,13 @@ export default function Admissions() {
                       href={doc.url}
                       target="_blank"
                       rel="noreferrer"
-                      className="flex items-center justify-between text-[#183D66] hover:underline py-1"
+                      className="flex items-center justify-between gap-2 text-[#183D66] hover:underline py-1"
                     >
                       <span className="inline-flex items-center gap-2">
-                        <CheckCircle2 className="w-3.5 h-3.5 text-[#C6A46A]" />
+                        <CheckCircle2 className="w-4 h-4 text-[#C6A46A] shrink-0" />
                         {doc.label}
                       </span>
-                      <ArrowUpRight className="w-3.5 h-3.5" />
+                      <ArrowUpRight className="w-4 h-4 shrink-0" />
                     </a>
                   </li>
                 ))}

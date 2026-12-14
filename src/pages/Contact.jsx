@@ -32,18 +32,18 @@ export default function Contact() {
         <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10 grid grid-cols-1 lg:grid-cols-12 gap-10">
           {/* Contact Information */}
           <div className="lg:col-span-5 space-y-6">
-            <div className="bg-[#101D35] text-white p-8 space-y-6">
+            <div className="bg-[#101D35] text-white p-7 sm:p-8 space-y-6">
               <div>
-                <p className="text-[11px] uppercase tracking-[0.2em] text-[#C6A46A] font-semibold">
+                <p className="text-xs uppercase tracking-[0.18em] text-[#C6A46A] font-semibold">
                   Campus Address
                 </p>
-                <h2 className="font-serif text-2xl text-white mt-2">
+                <h2 className="font-serif text-2xl sm:text-3xl text-white mt-2">
                   Interscience Institute of Management &amp; Technology
                 </h2>
-                <p className="text-xs text-white/70 mt-1">{INSTITUTION.odiaName}</p>
+                <p className="text-sm text-white/75 mt-1">{INSTITUTION.odiaName}</p>
               </div>
 
-              <div className="space-y-4 text-sm text-white/85 pt-4 border-t border-white/10">
+              <div className="space-y-4 text-sm sm:text-base text-white/90 pt-4 border-t border-white/10">
                 <div className="flex items-start gap-3">
                   <MapPin className="w-5 h-5 text-[#C6A46A] shrink-0 mt-0.5" />
                   <span>{INSTITUTION.address}</span>
@@ -57,7 +57,7 @@ export default function Contact() {
                 </div>
                 <div className="flex items-start gap-3">
                   <Mail className="w-5 h-5 text-[#C6A46A] shrink-0 mt-0.5" />
-                  <div>
+                  <div className="break-all">
                     <p>info@iimt.ac.in</p>
                     <p>admission@iimt.ac.in · principal@iimt.ac.in</p>
                   </div>
@@ -66,31 +66,31 @@ export default function Contact() {
             </div>
 
             <div className="bg-white border border-[#101D35]/10 p-6 space-y-4">
-              <h3 className="font-serif text-lg text-[#101D35] flex items-center gap-2">
+              <h3 className="font-serif text-xl text-[#101D35] flex items-center gap-2">
                 <ShieldCheck className="w-5 h-5 text-[#C6A46A]" />
                 24x7 Student &amp; Campus Support Helplines
               </h3>
               {INSTITUTION.helplines.map((h) => (
                 <div key={h.number} className="bg-[#F7F6F2] p-4 border border-[#101D35]/10">
-                  <p className="text-xs font-semibold text-[#183D66]">{h.label}</p>
-                  <p className="font-serif text-xl text-[#101D35] mt-0.5">{h.number}</p>
-                  <p className="text-xs text-[#555E6B] mt-0.5">{h.note}</p>
+                  <p className="text-xs sm:text-sm font-semibold text-[#183D66]">{h.label}</p>
+                  <p className="font-serif text-xl sm:text-2xl text-[#101D35] mt-0.5">{h.number}</p>
+                  <p className="text-xs sm:text-sm text-[#555E6B] mt-0.5">{h.note}</p>
                 </div>
               ))}
             </div>
           </div>
 
           {/* Validated Inquiry Form */}
-          <div className="lg:col-span-7 bg-white border border-[#101D35]/10 p-7 sm:p-10">
-            <p className="text-[11px] uppercase tracking-[0.2em] text-[#183D66] font-semibold">
+          <div className="lg:col-span-7 bg-white border border-[#101D35]/10 p-6 sm:p-10">
+            <p className="text-xs uppercase tracking-[0.18em] text-[#183D66] font-semibold">
               Send an Inquiry
             </p>
             <h2 className="font-serif text-2xl sm:text-3xl text-[#101D35] mt-2">
               Get in Touch With Us
             </h2>
 
-            <div className="mt-4 mb-6 p-3.5 bg-[#F7F6F2] border border-[#101D35]/10 flex items-start gap-2.5 text-xs text-[#555E6B]">
-              <AlertCircle className="w-4 h-4 text-[#183D66] shrink-0 mt-0.5" />
+            <div className="mt-4 mb-6 p-4 bg-[#F7F6F2] border border-[#101D35]/10 flex items-start gap-2.5 text-sm text-[#555E6B]">
+              <AlertCircle className="w-4 h-4 text-[#183D66] shrink-0 mt-1" />
               <span>
                 This redesigned frontend validates your inquiry locally. Connecting live form
                 delivery requires integrating your institutional mail server or form backend API.
@@ -114,7 +114,7 @@ export default function Contact() {
                   <p className="font-semibold">
                     Form validated for {submittedData.fullName} ({submittedData.email}).
                   </p>
-                  <p className="text-xs text-white/75 mt-1">
+                  <p className="text-xs sm:text-sm text-white/80 mt-1">
                     Subject: &ldquo;{submittedData.subject}&rdquo;. Please connect a backend
                     endpoint to dispatch emails directly, or email info@iimt.ac.in / call
                     +91-7381067748.
@@ -126,23 +126,23 @@ export default function Contact() {
             <form onSubmit={handleSubmit(onSubmit)} className="space-y-5" noValidate>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
                 <div>
-                  <label htmlFor="fullName" className="block text-xs font-semibold uppercase tracking-wider text-[#101D35] mb-2">
+                  <label htmlFor="fullName" className="block text-xs sm:text-sm font-semibold uppercase tracking-wider text-[#101D35] mb-2">
                     Full Name *
                   </label>
                   <input
                     id="fullName"
                     type="text"
                     {...register('fullName', { required: 'Full name is required.' })}
-                    className="w-full border border-[#101D35]/20 px-4 py-3 text-sm text-[#101D35] focus:outline-none focus:border-[#183D66]"
+                    className="w-full border border-[#101D35]/20 px-4 py-3 text-sm sm:text-base text-[#101D35] focus:outline-none focus:border-[#183D66]"
                     placeholder="Your full name"
                   />
                   {errors.fullName && (
-                    <p className="text-xs text-red-700 mt-1">{errors.fullName.message}</p>
+                    <p className="text-xs sm:text-sm text-red-700 mt-1">{errors.fullName.message}</p>
                   )}
                 </div>
 
                 <div>
-                  <label htmlFor="mobile" className="block text-xs font-semibold uppercase tracking-wider text-[#101D35] mb-2">
+                  <label htmlFor="mobile" className="block text-xs sm:text-sm font-semibold uppercase tracking-wider text-[#101D35] mb-2">
                     Mobile Number *
                   </label>
                   <input
@@ -155,18 +155,18 @@ export default function Contact() {
                         message: 'Enter a valid 10–15 digit phone number.',
                       },
                     })}
-                    className="w-full border border-[#101D35]/20 px-4 py-3 text-sm text-[#101D35] focus:outline-none focus:border-[#183D66]"
+                    className="w-full border border-[#101D35]/20 px-4 py-3 text-sm sm:text-base text-[#101D35] focus:outline-none focus:border-[#183D66]"
                     placeholder="+91 98XXXXXXXX"
                   />
                   {errors.mobile && (
-                    <p className="text-xs text-red-700 mt-1">{errors.mobile.message}</p>
+                    <p className="text-xs sm:text-sm text-red-700 mt-1">{errors.mobile.message}</p>
                   )}
                 </div>
               </div>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
                 <div>
-                  <label htmlFor="email" className="block text-xs font-semibold uppercase tracking-wider text-[#101D35] mb-2">
+                  <label htmlFor="email" className="block text-xs sm:text-sm font-semibold uppercase tracking-wider text-[#101D35] mb-2">
                     Email Address *
                   </label>
                   <input
@@ -179,33 +179,33 @@ export default function Contact() {
                         message: 'Enter a valid email address.',
                       },
                     })}
-                    className="w-full border border-[#101D35]/20 px-4 py-3 text-sm text-[#101D35] focus:outline-none focus:border-[#183D66]"
+                    className="w-full border border-[#101D35]/20 px-4 py-3 text-sm sm:text-base text-[#101D35] focus:outline-none focus:border-[#183D66]"
                     placeholder="name@example.com"
                   />
                   {errors.email && (
-                    <p className="text-xs text-red-700 mt-1">{errors.email.message}</p>
+                    <p className="text-xs sm:text-sm text-red-700 mt-1">{errors.email.message}</p>
                   )}
                 </div>
 
                 <div>
-                  <label htmlFor="subject" className="block text-xs font-semibold uppercase tracking-wider text-[#101D35] mb-2">
+                  <label htmlFor="subject" className="block text-xs sm:text-sm font-semibold uppercase tracking-wider text-[#101D35] mb-2">
                     Subject *
                   </label>
                   <input
                     id="subject"
                     type="text"
                     {...register('subject', { required: 'Subject is required.' })}
-                    className="w-full border border-[#101D35]/20 px-4 py-3 text-sm text-[#101D35] focus:outline-none focus:border-[#183D66]"
+                    className="w-full border border-[#101D35]/20 px-4 py-3 text-sm sm:text-base text-[#101D35] focus:outline-none focus:border-[#183D66]"
                     placeholder="Admissions / Academics / General"
                   />
                   {errors.subject && (
-                    <p className="text-xs text-red-700 mt-1">{errors.subject.message}</p>
+                    <p className="text-xs sm:text-sm text-red-700 mt-1">{errors.subject.message}</p>
                   )}
                 </div>
               </div>
 
               <div>
-                <label htmlFor="message" className="block text-xs font-semibold uppercase tracking-wider text-[#101D35] mb-2">
+                <label htmlFor="message" className="block text-xs sm:text-sm font-semibold uppercase tracking-wider text-[#101D35] mb-2">
                   Message *
                 </label>
                 <textarea
@@ -215,17 +215,17 @@ export default function Contact() {
                     required: 'Please enter your message.',
                     minLength: { value: 10, message: 'Message must be at least 10 characters.' },
                   })}
-                  className="w-full border border-[#101D35]/20 px-4 py-3 text-sm text-[#101D35] focus:outline-none focus:border-[#183D66]"
+                  className="w-full border border-[#101D35]/20 px-4 py-3 text-sm sm:text-base text-[#101D35] focus:outline-none focus:border-[#183D66]"
                   placeholder="Write your query regarding programmes, admissions, or institutional matters..."
                 />
                 {errors.message && (
-                  <p className="text-xs text-red-700 mt-1">{errors.message.message}</p>
+                  <p className="text-xs sm:text-sm text-red-700 mt-1">{errors.message.message}</p>
                 )}
               </div>
 
               <button
                 type="submit"
-                className="bg-[#101D35] hover:bg-[#183D66] text-white text-xs font-semibold uppercase tracking-[0.18em] px-8 py-4 transition-colors"
+                className="w-full sm:w-auto bg-[#101D35] hover:bg-[#183D66] text-white text-xs sm:text-sm font-semibold uppercase tracking-[0.16em] px-8 py-4 transition-colors"
               >
                 Validate &amp; Preview Inquiry
               </button>
