@@ -82,12 +82,14 @@ export default function Contact() {
 
           {/* Validated Inquiry Form */}
           <div className="lg:col-span-7 bg-white border border-[#101D35]/10 p-6 sm:p-10">
-            <p className="text-xs uppercase tracking-[0.18em] text-[#183D66] font-semibold">
-              Send an Inquiry
-            </p>
-            <h2 className="font-serif text-2xl sm:text-3xl text-[#101D35] mt-2">
-              Get in Touch With Us
-            </h2>
+            <div className="text-center lg:text-left">
+              <p className="text-xs uppercase tracking-[0.18em] text-[#183D66] font-semibold">
+                Send an Inquiry
+              </p>
+              <h2 className="font-serif text-2xl sm:text-3xl text-[#101D35] mt-2">
+                Get in Touch With Us
+              </h2>
+            </div>
 
             <div className="mt-4 mb-6 p-4 bg-[#F7F6F2] border border-[#101D35]/10 flex items-start gap-2.5 text-sm text-[#555E6B]">
               <AlertCircle className="w-4 h-4 text-[#183D66] shrink-0 mt-1" />

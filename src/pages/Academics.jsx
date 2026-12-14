@@ -34,7 +34,7 @@ export default function Academics() {
         <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10">
           {/* Filters & Search */}
           <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-10 pb-6 border-b border-[#101D35]/12">
-            <div className="flex flex-wrap gap-2">
+            <div className="flex flex-wrap justify-center md:justify-start gap-2">
               {PROGRAM_CATEGORIES.map((cat) => (
                 <button
                   key={cat}

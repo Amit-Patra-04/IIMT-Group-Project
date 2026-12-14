@@ -128,14 +128,14 @@ export default function Home() {
       >
         <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-center">
-            <div className="lg:col-span-6 space-y-6">
+            <div className="lg:col-span-6 space-y-6 text-center lg:text-left">
               <SectionHeading
                 eyebrow="Institutional Heritage · Est. 2007"
                 title="Grounded in Entrepreneurship, Excellence & Professionalism"
                 subtitle="Interscience Institute of Management & Technology (IIMT), Bhubaneswar was established in 2007 by committed academicians to deliver comprehensive education across Management and Engineering."
               />
 
-              <p className="text-base sm:text-[17px] text-[#555E6B] leading-relaxed">
+              <p className="text-base sm:text-[17px] text-[#555E6B] leading-relaxed max-w-2xl mx-auto lg:mx-0">
                 Situated on a tranquil, pollution-free 10-acre green campus at Kantabada,
                 Bhubaneswar, IIMT combines rigorous technical and business instruction with a
                 broad-based education that prepares students for lifelong leadership. Affiliated
@@ -144,7 +144,7 @@ export default function Home() {
                 &amp; Human Rights.
               </p>
 
-              <div className="grid grid-cols-1 sm:grid-cols-3 gap-5 sm:gap-6 pt-5 border-t border-[#101D35]/12">
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-5 sm:gap-6 pt-5 border-t border-[#101D35]/12 text-center lg:text-left">
                 <div>
                   <p
                     ref={counterYearsRef}
@@ -174,7 +174,7 @@ export default function Home() {
                 </div>
               </div>
 
-              <div className="pt-2 flex flex-wrap gap-6">
+              <div className="pt-2 flex flex-wrap justify-center lg:justify-start gap-6">
                 <Link
                   to="/about"
                   className="editorial-link text-xs sm:text-sm font-semibold uppercase tracking-[0.15em] text-[#101D35]"
@@ -220,7 +220,7 @@ export default function Home() {
       {/* 5: Academic Programs (Swiper Interactive Slider) */}
       <section className="py-16 sm:py-24 bg-white border-y border-[#101D35]/10">
         <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10">
-          <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+          <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12">
             <SectionHeading
               eyebrow="Academic Programmes · 2026–27"
               title="Undergraduate & Postgraduate Disciplines"
@@ -228,7 +228,7 @@ export default function Home() {
             />
             <Link
               to="/academics"
-              className="shrink-0 inline-flex items-center gap-2 bg-[#101D35] hover:bg-[#183D66] text-white text-xs sm:text-sm font-semibold uppercase tracking-[0.14em] px-6 py-3.5 transition-colors self-start md:self-auto"
+              className="shrink-0 inline-flex items-center justify-center gap-2 bg-[#101D35] hover:bg-[#183D66] text-white text-xs sm:text-sm font-semibold uppercase tracking-[0.14em] px-6 py-3.5 transition-colors self-center lg:self-auto"
             >
               <span>View All 9 Programmes</span>
               <ArrowRight className="w-4 h-4 text-[#C6A46A]" />
@@ -320,7 +320,7 @@ export default function Home() {
                 ))}
               </ul>
 
-              <div className="bg-white border border-[#101D35]/10 p-5 flex items-center gap-4">
+              <div className="bg-white border border-[#101D35]/10 p-5 flex flex-col sm:flex-row items-center text-center sm:text-left gap-4">
                 <img
                   src="/images/leadership/smita.jpg"
                   alt="Ms. Smita Ray"
@@ -337,13 +337,15 @@ export default function Home() {
                 </div>
               </div>
 
-              <Link
-                to="/placement"
-                className="inline-flex items-center gap-2 bg-[#101D35] hover:bg-[#183D66] text-white text-xs sm:text-sm font-semibold uppercase tracking-[0.14em] px-6 py-3.5 transition-colors"
-              >
-                <span>Explore SD&amp;P Cell &amp; Recruiters</span>
-                <ArrowRight className="w-4 h-4 text-[#C6A46A]" />
-              </Link>
+              <div className="flex justify-center lg:justify-start">
+                <Link
+                  to="/placement"
+                  className="inline-flex items-center justify-center gap-2 bg-[#101D35] hover:bg-[#183D66] text-white text-xs sm:text-sm font-semibold uppercase tracking-[0.14em] px-6 py-3.5 transition-colors"
+                >
+                  <span>Explore SD&amp;P Cell &amp; Recruiters</span>
+                  <ArrowRight className="w-4 h-4 text-[#C6A46A]" />
+                </Link>
+              </div>
             </div>
 
             <div className="lg:col-span-6 space-y-6">
@@ -408,7 +410,7 @@ export default function Home() {
       {/* 8: Campus Life Gallery */}
       <section className="py-16 sm:py-24 bg-white border-t border-[#101D35]/10">
         <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10">
-          <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+          <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
             <SectionHeading
               eyebrow="Campus Life & Facilities"
               title="A Stimulating Academic & Residential Community"
@@ -416,7 +418,7 @@ export default function Home() {
             />
             <Link
               to="/campus-life"
-              className="editorial-link text-xs sm:text-sm font-semibold uppercase tracking-[0.15em] text-[#183D66] shrink-0"
+              className="editorial-link text-xs sm:text-sm font-semibold uppercase tracking-[0.15em] text-[#183D66] shrink-0 self-center lg:self-auto"
             >
               <span>Explore Campus Life</span>
               <ArrowRight className="w-4 h-4 text-[#C6A46A]" />
@@ -430,7 +432,7 @@ export default function Home() {
       {/* 9: Institutional Achievements & Affiliations */}
       <section className="py-16 sm:py-24 bg-[#F7F6F2] border-t border-[#101D35]/10">
         <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10">
-          <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+          <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12">
             <SectionHeading
               eyebrow="Recognitions, Memberships & Councils"
               title="Institutional Affiliations & Academic Associations"
@@ -438,7 +440,7 @@ export default function Home() {
             />
             <Link
               to="/achievements"
-              className="editorial-link text-xs sm:text-sm font-semibold uppercase tracking-[0.15em] text-[#183D66] shrink-0"
+              className="editorial-link text-xs sm:text-sm font-semibold uppercase tracking-[0.15em] text-[#183D66] shrink-0 self-center lg:self-auto"
             >
               <span>All Achievements &amp; MoUs</span>
               <ArrowRight className="w-4 h-4 text-[#C6A46A]" />
@@ -588,7 +590,7 @@ export default function Home() {
       {/* 12: Virtual Campus Tour */}
       <section className="py-16 sm:py-24 bg-[#F7F6F2] border-t border-[#101D35]/10">
         <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10">
-          <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+          <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
             <SectionHeading
               eyebrow="Virtual Campus Tour & Open House"
               title="Experience IIMT Bhubaneswar"
@@ -598,7 +600,7 @@ export default function Home() {
               href={VIRTUAL_TOUR_MEDIA.youtubeChannel}
               target="_blank"
               rel="noreferrer"
-              className="inline-flex items-center gap-2 bg-[#101D35] hover:bg-[#183D66] text-white text-xs sm:text-sm font-semibold uppercase tracking-[0.14em] px-5 py-3.5 transition-colors shrink-0 self-start md:self-auto"
+              className="inline-flex items-center justify-center gap-2 bg-[#101D35] hover:bg-[#183D66] text-white text-xs sm:text-sm font-semibold uppercase tracking-[0.14em] px-5 py-3.5 transition-colors shrink-0 self-center lg:self-auto"
             >
               <PlayCircle className="w-4 h-4 text-[#C6A46A]" />
               <span>View All Videos on YouTube</span>
@@ -642,7 +644,7 @@ export default function Home() {
       {/* 13: News & Announcements */}
       <section className="py-16 sm:py-24 bg-white border-t border-[#101D35]/10">
         <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10">
-          <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+          <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12">
             <SectionHeading
               eyebrow="Official Notices & Circulars"
               title="Latest News, Approvals & Events"
@@ -650,7 +652,7 @@ export default function Home() {
             />
             <Link
               to="/notices"
-              className="editorial-link text-xs sm:text-sm font-semibold uppercase tracking-[0.15em] text-[#183D66] shrink-0"
+              className="editorial-link text-xs sm:text-sm font-semibold uppercase tracking-[0.15em] text-[#183D66] shrink-0 self-center lg:self-auto"
             >
               <span>View All Notices</span>
               <ArrowRight className="w-4 h-4 text-[#C6A46A]" />
@@ -672,14 +674,14 @@ export default function Home() {
       <section className="py-16 sm:py-20 bg-[#183D66] text-white">
         <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-            <div className="lg:col-span-6">
+            <div className="lg:col-span-6 text-center lg:text-left">
               <p className="text-xs sm:text-[13px] uppercase tracking-[0.2em] text-[#C6A46A] font-semibold mb-2">
                 Stay Informed
               </p>
               <h2 className="font-serif text-2xl sm:text-3xl lg:text-4xl text-white">
                 Subscribe for Institutional Bulletins &amp; Brochure Updates
               </h2>
-              <p className="text-sm sm:text-base text-white/80 mt-2">
+              <p className="text-sm sm:text-base text-white/80 mt-2 max-w-xl mx-auto lg:mx-0">
                 Receive admissions notifications, IIMT Gazette highlights, and academic event
                 schedules.
               </p>
@@ -712,12 +714,12 @@ export default function Home() {
                     />
                   </div>
                   {errors.email && (
-                    <p className="text-xs sm:text-sm text-[#D9BE8C] mt-1.5">{errors.email.message}</p>
+                    <p className="text-xs sm:text-sm text-[#D9BE8C] mt-1.5 text-center sm:text-left">{errors.email.message}</p>
                   )}
                 </div>
                 <button
                   type="submit"
-                  className="bg-[#C6A46A] hover:bg-[#D9BE8C] text-[#101D35] font-semibold text-xs sm:text-sm uppercase tracking-[0.16em] px-7 py-3.5 transition-colors shrink-0 self-start sm:self-auto"
+                  className="bg-[#C6A46A] hover:bg-[#D9BE8C] text-[#101D35] font-semibold text-xs sm:text-sm uppercase tracking-[0.16em] px-7 py-3.5 transition-colors shrink-0 w-full sm:w-auto"
                 >
                   Subscribe
                 </button>

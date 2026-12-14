@@ -196,15 +196,15 @@ export default function Hero() {
         {/* Top Editorial Masthead Row */}
         <div
           ref={metaRef}
-          className="flex flex-wrap items-center justify-between gap-3 pb-5 mb-8 sm:mb-12 border-b border-white/15"
+          className="flex flex-col lg:flex-row flex-wrap items-center justify-between gap-3 pb-5 mb-8 sm:mb-12 border-b border-white/15 text-center lg:text-left"
         >
-          <div className="flex items-center gap-3">
-            <span className="h-[1px] w-6 sm:w-8 bg-[#C6A46A] shrink-0" />
+          <div className="flex items-center justify-center lg:justify-start gap-3">
+            <span className="hidden sm:inline-block h-[1px] w-8 bg-[#C6A46A] shrink-0" />
             <span className="text-xs sm:text-[13px] uppercase tracking-[0.18em] text-[#C6A46A] font-semibold">
               Interscience Institute of Management &amp; Technology · Est. 2007
             </span>
           </div>
-          <div className="flex items-center gap-3 text-xs sm:text-[13px] uppercase tracking-[0.16em] text-white/75 font-medium">
+          <div className="flex items-center justify-center gap-3 text-xs sm:text-[13px] uppercase tracking-[0.16em] text-white/75 font-medium">
             <span>Kantabada, Bhubaneswar</span>
             <span className="text-[#C6A46A]" aria-hidden="true">
               /
@@ -216,7 +216,7 @@ export default function Hero() {
         {/* Main Asymmetric Editorial Composition */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
           {/* Left 7 Cols — Monumental Typography & Actions */}
-          <div className="lg:col-span-7 lg:pr-6">
+          <div className="lg:col-span-7 lg:pr-6 text-center lg:text-left">
             <h1 className="font-serif text-[2.25rem] sm:text-5xl md:text-6xl xl:text-[4.55rem] leading-[1.06] tracking-[-0.02em] font-medium text-white">
               <span className="block overflow-hidden pb-1">
                 <span
@@ -262,7 +262,7 @@ export default function Hero() {
 
             <div
               ref={bodyRef}
-              className="mt-6 sm:mt-8 pl-4 sm:pl-5 border-l-2 border-[#C6A46A] max-w-xl"
+              className="mt-6 sm:mt-8 pt-4 lg:pt-0 lg:pl-5 border-t-2 lg:border-t-0 lg:border-l-2 border-[#C6A46A] max-w-xl mx-auto lg:mx-0"
             >
               <p className="text-base sm:text-lg text-[#F7F6F2]/90 leading-relaxed font-light">
                 Empowering the next generation through quality education, innovation,
@@ -271,10 +271,10 @@ export default function Hero() {
               </p>
             </div>
 
-            <div ref={ctaRef} className="mt-8 sm:mt-9 flex flex-wrap items-center gap-3.5 sm:gap-5">
+            <div ref={ctaRef} className="mt-8 sm:mt-9 flex flex-wrap items-center justify-center lg:justify-start gap-3.5 sm:gap-5">
               <Link
                 to="/about"
-                className="group inline-flex items-center gap-2.5 bg-[#C6A46A] hover:bg-[#D9BE8C] text-[#101D35] text-xs sm:text-sm font-semibold uppercase tracking-[0.16em] px-6 sm:px-7 py-3.5 sm:py-4 transition-all duration-300"
+                className="group w-full sm:w-auto justify-center inline-flex items-center gap-2.5 bg-[#C6A46A] hover:bg-[#D9BE8C] text-[#101D35] text-xs sm:text-sm font-semibold uppercase tracking-[0.16em] px-6 sm:px-7 py-3.5 sm:py-4 transition-all duration-300"
               >
                 <span>Explore IIMT</span>
                 <ArrowRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" />
@@ -282,7 +282,7 @@ export default function Hero() {
 
               <Link
                 to="/academics"
-                className="group inline-flex items-center gap-2.5 bg-white/5 hover:bg-white text-white hover:text-[#101D35] border border-white/30 text-xs sm:text-sm font-semibold uppercase tracking-[0.16em] px-6 sm:px-7 py-3.5 sm:py-4 transition-all duration-300"
+                className="group w-full sm:w-auto justify-center inline-flex items-center gap-2.5 bg-white/5 hover:bg-white text-white hover:text-[#101D35] border border-white/30 text-xs sm:text-sm font-semibold uppercase tracking-[0.16em] px-6 sm:px-7 py-3.5 sm:py-4 transition-all duration-300"
               >
                 <span>Explore Programs</span>
                 <ArrowRight className="w-4 h-4 text-[#C6A46A] group-hover:text-[#101D35] transition-transform duration-300 group-hover:translate-x-1" />
@@ -290,7 +290,7 @@ export default function Hero() {
 
               <a
                 href="#institutional-intro"
-                className="inline-flex items-center gap-2 text-xs sm:text-sm font-semibold uppercase tracking-[0.14em] text-white/80 hover:text-[#C6A46A] transition-colors py-2 ml-0 sm:ml-2"
+                className="inline-flex items-center justify-center gap-2 text-xs sm:text-sm font-semibold uppercase tracking-[0.14em] text-white/80 hover:text-[#C6A46A] transition-colors py-2 ml-0 sm:ml-2"
               >
                 <PlayCircle className="w-4 h-4 text-[#C6A46A]" />
                 <span>Scroll Tour</span>
@@ -390,7 +390,7 @@ export default function Hero() {
             <Link
               key={item.roman}
               to={item.to}
-              className="group flex items-start gap-3.5 hover:opacity-95 transition-opacity"
+              className="group flex flex-col sm:flex-row items-center sm:items-start text-center sm:text-left gap-2 sm:gap-3.5 hover:opacity-95 transition-opacity"
             >
               <span className="font-serif italic text-xl text-[#C6A46A] leading-none pt-0.5">
                 {item.roman}.

@@ -18,10 +18,10 @@ export default function Footer() {
     <footer className="bg-[#101D35] text-[#F7F6F2] pt-16 sm:pt-20 pb-10 border-t border-[#C6A46A]/30">
       <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10">
         {/* Responsive Multi-Column Grid: 1 col mobile, 2 cols tablet, 12 cols desktop */}
-        <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-12 gap-10 lg:gap-12 pb-12 sm:pb-14 border-b border-white/10">
+        <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-12 gap-10 lg:gap-12 pb-12 sm:pb-14 border-b border-white/10 text-center md:text-left">
           {/* Brand, Helplines & Socials */}
           <div className="md:col-span-2 xl:col-span-4 space-y-5">
-            <div className="flex items-center gap-4">
+            <div className="flex flex-col sm:flex-row items-center justify-center md:justify-start gap-4">
               <div className="h-14 w-14 sm:h-16 sm:w-16 bg-white p-2 flex items-center justify-center shrink-0">
                 <img
                   src="/images/logo.png"
@@ -40,14 +40,14 @@ export default function Footer() {
             </div>
 
             <p className="text-sm text-white/70 leading-relaxed">{INSTITUTION.odiaName}</p>
-            <p className="text-sm sm:text-[15px] text-white/85 leading-relaxed max-w-xl">
+            <p className="text-sm sm:text-[15px] text-white/85 leading-relaxed max-w-xl mx-auto md:mx-0">
               AICTE approved and affiliated with Biju Patnaik University of Technology (BPUT),
               Odisha. Grounded in entrepreneurship, academic excellence, and holistic student
               formation.
             </p>
 
             {/* Helplines */}
-            <div className="bg-[#183D66]/60 border border-white/15 p-4 sm:p-5 space-y-2.5">
+            <div className="bg-[#183D66]/60 border border-white/15 p-4 sm:p-5 space-y-2.5 text-left">
               <p className="text-xs uppercase tracking-[0.16em] text-[#C6A46A] font-semibold flex items-center gap-2">
                 <ShieldCheck className="w-4 h-4 shrink-0" />
                 Campus Support Helplines
@@ -62,7 +62,7 @@ export default function Footer() {
             </div>
 
             {/* Socials */}
-            <div className="flex flex-wrap items-center gap-3 pt-1">
+            <div className="flex flex-wrap items-center justify-center md:justify-start gap-3 pt-1">
               {[
                 { icon: Facebook, href: INSTITUTION.socials.facebook, label: 'Facebook' },
                 { icon: Twitter, href: INSTITUTION.socials.twitter, label: 'Twitter' },
@@ -191,15 +191,15 @@ export default function Footer() {
             </div>
 
             <div className="space-y-3 pt-4 border-t border-white/10 text-sm text-white/85">
-              <div className="flex items-start gap-2.5">
+              <div className="flex items-start justify-center md:justify-start gap-2.5">
                 <MapPin className="w-4 h-4 text-[#C6A46A] shrink-0 mt-1" />
                 <span className="leading-relaxed">{INSTITUTION.address}</span>
               </div>
-              <div className="flex items-start gap-2.5">
+              <div className="flex items-start justify-center md:justify-start gap-2.5">
                 <Phone className="w-4 h-4 text-[#C6A46A] shrink-0 mt-1" />
                 <span>+91-7381067748 / 7381067741 / 7381067752</span>
               </div>
-              <div className="flex items-center gap-2.5">
+              <div className="flex items-center justify-center md:justify-start gap-2.5">
                 <Mail className="w-4 h-4 text-[#C6A46A] shrink-0" />
                 <a href="mailto:info@iimt.ac.in" className="hover:text-white break-all">
                   info@iimt.ac.in
@@ -210,12 +210,12 @@ export default function Footer() {
         </div>
 
         {/* Bottom Copyright Bar */}
-        <div className="pt-8 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-4 text-sm text-white/70">
+        <div className="pt-8 flex flex-col lg:flex-row items-center justify-between gap-4 text-sm text-white/70 text-center lg:text-left">
           <p className="leading-relaxed">
             © {new Date().getFullYear()} Interscience Institute of Management &amp; Technology (IIMT),
             Bhubaneswar. All rights reserved.
           </p>
-          <div className="flex flex-wrap items-center gap-x-6 gap-y-2">
+          <div className="flex flex-wrap items-center justify-center lg:justify-end gap-x-6 gap-y-2">
             <a
               href="https://www.aicte.gov.in/"
               target="_blank"

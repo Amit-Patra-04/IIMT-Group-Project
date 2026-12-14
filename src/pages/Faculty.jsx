@@ -71,14 +71,14 @@ export default function Faculty() {
           <div className="space-y-12">
             {filteredDepts.map((dept) => (
               <div key={dept.department} className="bg-white border border-[#101D35]/10 p-6 sm:p-8">
-                <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-5 mb-6 border-b border-[#101D35]/10">
+                <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-5 mb-6 border-b border-[#101D35]/10 text-center sm:text-left">
                   <div>
                     <h2 className="font-serif text-2xl sm:text-3xl text-[#101D35]">{dept.department}</h2>
                     <p className="text-sm text-[#183D66] font-semibold mt-1">
                       Head of Department: {dept.hod}
                     </p>
                   </div>
-                  <span className="text-xs sm:text-sm text-[#555E6B] bg-[#F7F6F2] px-3 py-1 border border-[#101D35]/10 self-start">
+                  <span className="text-xs sm:text-sm text-[#555E6B] bg-[#F7F6F2] px-3 py-1 border border-[#101D35]/10 self-center sm:self-start">
                     {dept.members.length} Faculty Listed
                   </span>
                 </div>

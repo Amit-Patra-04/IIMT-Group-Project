@@ -31,7 +31,7 @@ export default function Notices() {
       <section className="py-16 sm:py-24 bg-[#F7F6F2]">
         <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10">
           <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4 mb-10 pb-6 border-b border-[#101D35]/12">
-            <div className="flex flex-wrap gap-2">
+            <div className="flex flex-wrap justify-center lg:justify-start gap-2">
               {NOTICE_CATEGORIES.map((cat) => (
                 <button
                   key={cat}

@@ -17,7 +17,7 @@ export default function About() {
       {/* Institutional Story */}
       <section className="py-16 sm:py-24 bg-[#F7F6F2]">
         <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
-          <div className="lg:col-span-6 space-y-5">
+          <div className="lg:col-span-6 space-y-5 text-center lg:text-left">
             <SectionHeading
               eyebrow="Heritage & Evolution"
               title="From a Pioneer B-School in 2007 to a Multidisciplinary Technical & Management Hub"
@@ -32,7 +32,7 @@ export default function About() {
               (180 seats) and MCA (120 seats) programmes. In 2025, with AICTE approval, IIMT
               expanded into undergraduate B.Tech and postgraduate M.Tech engineering education.
             </p>
-            <div className="pt-2 flex flex-wrap gap-6">
+            <div className="pt-2 flex flex-wrap justify-center lg:justify-start gap-6">
               <Link
                 to="/vision-mission"
                 className="editorial-link text-xs sm:text-sm font-semibold uppercase tracking-[0.15em] text-[#183D66]"
@@ -79,7 +79,7 @@ export default function About() {
                 key={leader.name}
                 className="bg-[#F7F6F2] border border-[#101D35]/10 p-6 sm:p-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start"
               >
-                <div className="lg:col-span-3 max-w-xs">
+                <div className="lg:col-span-3 max-w-xs mx-auto lg:mx-0 text-center lg:text-left">
                   <div className="aspect-[4/5] bg-white border border-[#101D35]/10 overflow-hidden">
                     <img
                       src={leader.image}

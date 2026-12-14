@@ -16,7 +16,7 @@ export default function Achievements() {
       {/* AICTE UHV Highlight */}
       <section className="py-16 sm:py-20 bg-[#F7F6F2]">
         <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
-          <div className="lg:col-span-7 space-y-4">
+          <div className="lg:col-span-7 space-y-4 text-center lg:text-left">
             <p className="text-xs sm:text-[13px] uppercase tracking-[0.2em] text-[#183D66] font-semibold">
               AICTE Recognition (2025–2027)
             </p>

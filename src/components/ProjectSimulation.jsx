@@ -159,8 +159,8 @@ export default function ProjectSimulation({ embedded = false }) {
     >
       <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10">
         {/* Header & Clear Prototype Label */}
-        <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 pb-10 border-b border-[#101D35]/12">
-          <div className="max-w-3xl">
+        <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 pb-10 border-b border-[#101D35]/12 text-center lg:text-left">
+          <div className="max-w-3xl mx-auto lg:mx-0">
             <div className="inline-flex items-center gap-2 bg-[#101D35] text-[#C6A46A] px-3.5 py-1.5 text-xs uppercase tracking-[0.18em] font-semibold mb-4">
               <Layers className="w-4 h-4 shrink-0" />
               <span>Academic Prototype · Demonstration Data Only</span>
@@ -175,7 +175,7 @@ export default function ProjectSimulation({ embedded = false }) {
           {embedded && (
             <Link
               to="/project-simulation"
-              className="shrink-0 inline-flex items-center justify-center gap-2 bg-[#183D66] hover:bg-[#101D35] text-white text-xs sm:text-sm font-semibold uppercase tracking-[0.14em] px-6 py-3.5 transition-colors self-start lg:self-auto"
+              className="shrink-0 inline-flex items-center justify-center gap-2 bg-[#183D66] hover:bg-[#101D35] text-white text-xs sm:text-sm font-semibold uppercase tracking-[0.14em] px-6 py-3.5 transition-colors self-center lg:self-auto"
             >
               <span>Open Full Simulation Page</span>
               <ArrowRight className="w-4 h-4 text-[#C6A46A]" />
@@ -185,7 +185,7 @@ export default function ProjectSimulation({ embedded = false }) {
 
         {/* Main Concept: 9 Core Modules */}
         <div className="mt-12">
-          <p className="text-xs sm:text-sm uppercase tracking-[0.18em] text-[#183D66] font-semibold mb-5">
+          <p className="text-xs sm:text-sm uppercase tracking-[0.18em] text-[#183D66] font-semibold mb-5 text-center lg:text-left">
             Proposed System Architecture — 9 Core Modules
           </p>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
@@ -209,7 +209,7 @@ export default function ProjectSimulation({ embedded = false }) {
         {/* Interactive Role-Based Dashboard Preview */}
         <div className="mt-14 bg-white border border-[#101D35]/15 shadow-lg overflow-hidden">
           {/* Top Simulation Toolbar */}
-          <div className="bg-[#101D35] text-white px-5 sm:px-8 py-5 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+          <div className="bg-[#101D35] text-white px-5 sm:px-8 py-5 flex flex-col lg:flex-row lg:items-center justify-between gap-4 text-center lg:text-left">
             <div>
               <p className="text-xs uppercase tracking-[0.18em] text-[#C6A46A] font-semibold">
                 Interactive Conceptual Preview (Demonstration Data)
@@ -569,7 +569,7 @@ export default function ProjectSimulation({ embedded = false }) {
               </div>
 
               {/* Category Filters */}
-              <div className="flex flex-wrap items-center gap-2 mb-4">
+              <div className="flex flex-wrap items-center justify-center sm:justify-start gap-2 mb-4">
                 <Filter className="w-4 h-4 text-[#555E6B] mr-0.5" />
                 {['All', 'Academic', 'Examinations', 'Events', 'Placement', 'Administration'].map(
                   (cat) => (

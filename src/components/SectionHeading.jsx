@@ -5,7 +5,10 @@ export default function SectionHeading({
   align = 'left',
   dark = false,
 }) {
-  const alignClass = align === 'center' ? 'text-center mx-auto' : 'text-left';
+  const alignClass =
+    align === 'center'
+      ? 'text-center mx-auto'
+      : 'text-center lg:text-left mx-auto lg:mx-0';
 
   return (
     <div className={`max-w-3xl ${alignClass}`}>

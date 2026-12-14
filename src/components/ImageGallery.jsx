@@ -14,7 +14,7 @@ export default function ImageGallery({ items }) {
   return (
     <div>
       {/* Filter tabs */}
-      <div className="flex flex-wrap gap-2.5 mb-8">
+      <div className="flex flex-wrap justify-center lg:justify-start gap-2.5 mb-8">
         {categories.map((cat) => (
           <button
             key={cat}

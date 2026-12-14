@@ -73,10 +73,10 @@ export default function VisionMission() {
             ))}
           </div>
 
-          <div className="mt-10">
+          <div className="mt-10 flex justify-center lg:justify-start">
             <Link
               to="/academics"
-              className="inline-flex items-center gap-2 bg-[#101D35] hover:bg-[#183D66] text-white text-xs sm:text-sm font-semibold uppercase tracking-[0.15em] px-6 py-3.5 transition-colors"
+              className="inline-flex items-center justify-center gap-2 bg-[#101D35] hover:bg-[#183D66] text-white text-xs sm:text-sm font-semibold uppercase tracking-[0.15em] px-6 py-3.5 transition-colors"
             >
               <span>Explore Academic Programmes</span>
               <ArrowRight className="w-4 h-4 text-[#C6A46A]" />
